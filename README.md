@@ -2,6 +2,21 @@
 
 This is a **Git-managed UX design harness** for UFROSafe, a mobile near-miss / unsafe-condition reporting concept at Universidad de La Frontera. It enforces a **strict Hito 1 → Hito 2 sequence** and a reviewable **one-Git-commit-per-AI-prompt** trail before each UX-related agent invocation. Source images/Canvas/Personas/benchmark are human input: no AI-generated replacements for Hito 1 research/formalization.
 
+## CI and existing AI logs (v6.1 regression fix)
+
+**Keep real team history.** Each captured prompt is supposed to create an `ai_log/entries/AI-*.md` file in the shared Git repository. Those files must remain tracked and auditable. The integration tests, however, expect a fresh test repository and must NOT treat real AI logs as test fixtures.
+
+The integration suites now use `tests/fixture_helpers.py` to construct a **separate temporary test repository**. It excludes only the copied prompt and learning entry records, plus any copied Hito 1 checkpoint; it resets milestone state to Hito 1 and regenerates test-only approved rules. It does **not** delete or rewrite anything in the real working repository. This prevents false failures such as `Expected 1 log, got 2` after the first legitimate team prompt is committed.
+
+Run the same workflow steps locally before opening a PR:
+
+```bash
+python tools/harness.py audit --mode working
+python -m unittest discover -s tests -v
+```
+
+**Do not run `git rm ai_log/entries/AI-*.md` to make tests green.** If `audit --mode working` reports a malformed real log, fix that specific entry through its documented review/triage workflow; don't hide it from the audit. `audit --mode release` intentionally remains stricter and requires a completed human review before closing Hito 1.
+
 ## Updating an existing team repository (v4/v5 → v6)
 
 **Do not replace the team's existing `ai_log/entries/`, `learning/entries/`, `learning/APPROVED_RULES.md`, `context/` intake/decisions, or reviewed evidence with clean template copies.** These directories may already contain real collaborative history. Back up or commit your current branch first; copy only the new/changed instructions and tools, inspect `git diff`, and merge through a pull request. If the repository already customized AGENTS/CLAUDE design rules, reconcile rather than overwrite them. The package includes baseline source artifacts only for new setups.
@@ -134,3 +149,41 @@ OpenCode reads project-wide [`AGENTS.md`](AGENTS.md) and explicitly loads the de
 To use it, start OpenCode from the repository root, on your own `ux/` branch with Git author and upstream configured. Install Python 3.11+ and Git. OpenCode loads `.opencode/plugins` automatically when starting; restart it after adding or changing the plugin. If Python is not found, configure `UX_HARNESS_PYTHON` with the local Python executable. On Windows the plugin defaults to `py -3`. Test with a non-sensitive prompt, then verify `ai_log/entries/`, `git log -1`, and the remote branch. Run `python tools/harness.py doctor` before testing.
 
 **Not an automatic Figma audit:** OpenCode messages logged through the plugin still require human classification and three reasoned decisions for HD-assisted artefacts. Attachment bytes, conversation text sent to external Figma/browser apps, and prompts from other installations without the plugin are outside this capture. Pushes may fail and must be reconciled. Do not paste keys, personally identifiable research details, or confidential source content into Git-recorded prompts. See `team/AUTOMATIC_PROMPT_LOGGING.md` for the complete procedure.
+
+## Handoff — preserve real progress across Codex, Claude Code and OpenCode
+
+The `handoff/` area records **what was actually done**, not just what the team asked the AI to do. Read [handoff/README.md](handoff/README.md) for full commands, Git rules and evidence examples.
+
+| Location | Purpose |
+|---|---|
+| `handoff/sessions/HO-*.json` | One committed, immutable task update per actual change, with task ID, author, milestone, status, evidence, prompt ID and next action |
+| `handoff/reviews/RV-*.json` | Independent human inspection of a specific reported-complete update |
+| `handoff/CURRENT_HANDOFF.md` | Regenerated snapshot: last update, blockers, next actions |
+| `handoff/PROGRESS.md` | Regenerated progress by task; distinguishes claimed work from verified work |
+| `handoff/TASKS.md` | Regenerated open/completed task overview |
+| `handoff/DECISIONS.md` | Trace of reported rationale, not formal project approval |
+
+At the start of any session **sync your branch first** and run:
+
+```bash
+python tools/handoff.py show
+```
+
+After finishing work, record one update per task. When an AI reports completion, include the actual corresponding AI Log ID and a real Figma frame URL or evidence:
+
+```bash
+python tools/handoff.py record --task-id UX-HD-01 --title "Privacy selection" \
+  --state reported-complete --summary "Updated the privacy choice flow in Figma" \
+  --agent opencode --author "Teammate A" --ai-log AI-REAL-ID \
+  --figma-url "https://www.figma.com/design/REAL_ID/..." \
+  --next-action "Independent human UX review" --push
+```
+
+A teammate then verifies the real evidence using `python tools/handoff.py verify --help`. After all team branches/PRs are integrated, a coordinator runs:
+
+```bash
+python tools/handoff.py refresh --commit --push
+python tools/handoff.py check
+```
+
+**Why summaries are not rewritten on each prompt:** team members work on separate Git branches, so editing one shared `CURRENT_HANDOFF.md` on every prompt would cause recurring merge conflicts. The per-task records are written/committed independently; `handoff.py show` computes the latest *locally available* state on demand, and a coordinator refreshes the human-readable snapshots from merged records. The automatic prompt hooks also supply a short live handoff summary, but cannot see or assert changes in Figma. Git push failures remain local-only. The Hito 1 checkpoint and Hito 2 lock are unchanged.

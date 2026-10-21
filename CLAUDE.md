@@ -13,3 +13,7 @@ On **every UX design turn**, read `context/README.md`, `context/PROJECT_BRIEF.md
 ## Per-turn design rules (mandatory)
 
 Before changing **any Figma HD frame**, check the current `design/DESIGN_CONSTRAINTS.md`. The trusted `UserPromptSubmit` hook supplies its text and content hash at each turn; use the working-tree source as the authority and flag conflicts with academic/source constraints. Do not use an earlier chat turn as a substitute. Check `design/SCREEN_ACCEPTANCE_CRITERIA.md` against actual frames and cite visual evidence; structural CLI checks do not prove compliance. Team changes to design requirements must be committed/reviewed, while defect-derived rules go through independent approval in `learning/`.
+
+## Required session handoff
+
+Read `handoff/README.md` and run `python tools/handoff.py show` at task start. After real work, record an evidenced task update as described in `AGENTS.md`; a prompt is not evidence of a finished task.

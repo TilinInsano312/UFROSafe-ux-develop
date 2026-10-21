@@ -40,6 +40,9 @@ REQUIRED_FILES = [
     'tools/learning.py', 'tools/design_rules.py', 'learning/README.md', 'learning/APPROVED_RULES.md',
     'context/README.md', 'context/PROJECT_BRIEF.md', 'context/OPEN_QUESTIONS.md',
     'learning/ERROR_CHECKLIST.md', 'context/decisions/TEMPLATE.md',
+    'tools/handoff.py', 'handoff/README.md', 'handoff/CURRENT_HANDOFF.md',
+    'handoff/PROGRESS.md', 'handoff/TASKS.md', 'handoff/DECISIONS.md',
+    'handoff/templates/SESSION_HANDOFF.md',
     'hito2/HITO2_RUBRIC_CHECKLIST.md', 'hito2/HAI_AUDIT_TEMPLATE.md',
     'hito2/ERROR_MATRIX_TEMPLATE.md', 'hito2/AUTONOMY_CONTRACT_TEMPLATE.md',
     'hito2/AI_FEATURE_SPEC.md', 'hito2/EVALUATION_PLAN_TEMPLATE.md',
@@ -379,6 +382,12 @@ def run_audit(mode: str) -> list[str]:
         issues.extend(design_rules.audit_design_rules())
     except (OSError, ValueError) as exc:
         issues.append(f'Design constraints audit error: {exc}')
+    # Handoff records are evidence-bearing team updates; snapshots are not proof of execution.
+    try:
+        import handoff
+        issues.extend(handoff.audit())
+    except (ValueError, OSError, KeyError) as exc:
+        issues.append(f'Handoff audit error: {exc}')
     # Detect tampered/generated instructions and malformed learning records.
     try:
         import learning
@@ -549,6 +558,12 @@ def cmd_status(_: argparse.Namespace) -> int:
     print('UFROSafe collaborative UX harness')
     print(f'Active: {stage}; AI log entries: {len(entries)}; human-reviewed: {reviewed}; pending: {len(entries)-reviewed}')
     print('Hito 1 checkpoint: ' + ('present' if CHECKPOINT1.exists() else 'not created'))
+    try:
+        import handoff
+        events, reviews = handoff.state_data()
+        print(f'Handoff events: {len(events)}; human evidence reviews: {len(reviews)}')
+    except (OSError, ValueError) as exc:
+        print(f'Handoff: unavailable ({exc})')
     print('Codex and Claude Code: UserPromptSubmit captures prompts once project hooks are trusted/enabled.')
     print('Direct web Figma/ChatGPT prompts are outside these hooks. Push may require upstream/permissions.')
     return 0

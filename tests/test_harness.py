@@ -6,6 +6,7 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+from tests.fixture_helpers import copy_isolated_harness
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -15,7 +16,7 @@ class HarnessTests(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         self.root = Path(self.tmp.name) / 'UFROSafe_UX_Harness'
-        shutil.copytree(ROOT, self.root, ignore=shutil.ignore_patterns('.git', '__pycache__', '.generated'))
+        copy_isolated_harness(ROOT, self.root)
         self.git('init', '-q')
         self.git('config', 'user.name', 'QA Tester')
         self.git('config', 'user.email', 'qa@example.test')

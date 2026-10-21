@@ -23,6 +23,7 @@ from types import SimpleNamespace
 import harness
 import learning
 import design_rules
+import handoff
 
 ROOT = Path(__file__).resolve().parents[1]
 ENTRY_DIR = ROOT / 'ai_log' / 'entries'
@@ -127,6 +128,12 @@ def capture(payload: dict, client: str) -> int:
     design_context = (f'\n\nMANDATORY UFROSafe DESIGN CONSTRAINTS [revision {design_sha}; design/DESIGN_CONSTRAINTS.md]:\n'
                       + design_content +
                       '\nReview actual Figma screens with design/SCREEN_ACCEPTANCE_CRITERIA.md; CLI cannot verify visuals.')
+    # Provide fresh task continuity from merged append-only handoff events. This is
+    # informational context, not permission to assert Figma edits without evidence.
+    try:
+        design_context += '\n\n' + handoff.brief_for_hook(stage)
+    except (OSError, ValueError, KeyError) as exc:
+        return response(client, 'Could not load shared handoff context: ' + safe_field(exc), block=True)
 
     session_id = safe_field(payload.get('session_id') or 'not-provided')
     turn_id = safe_field(payload.get('turn_id') or payload.get('message_id') or '')

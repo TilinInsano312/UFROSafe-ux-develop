@@ -12,5 +12,7 @@ jobs:
           python-version: '3.11'
       - name: Audit collaborative UX harness and AI logs
         run: python tools/harness.py audit --mode working
+      - name: Validate cross-agent handoff records
+        run: python tools/handoff.py check
       - name: Run harness integration tests
         run: python -m unittest discover -s tests -v

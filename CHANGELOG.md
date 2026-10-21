@@ -1,3 +1,11 @@
+## v7 — Evidence-first collaborative handoff
+
+- Added `handoff/` live task status, append-only per-agent session updates, and independent human review records.
+- Added `tools/handoff.py` (`show`, `record`, `verify`, `refresh`, `check`).
+- Codex / Claude Code / OpenCode prompt context includes current locally merged handoff summary; Hito 1 and AI Log gates remain unchanged.
+- Git collision avoidance: per-update commits; regenerate shared dashboards after merge.
+- Added integration tests and README instructions.
+
 # UFROSafe UX Harness — Version Notes
 
 ## v6 — OpenCode collaborative prompt capture

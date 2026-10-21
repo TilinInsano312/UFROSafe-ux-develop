@@ -7,6 +7,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from tests.fixture_helpers import copy_isolated_harness
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -17,7 +18,7 @@ class PromptHookTests(unittest.TestCase):
         self.addCleanup(self.tmp.cleanup)
         self.path = Path(self.tmp.name)
         self.repo = self.path / 'UFROSafe_UX_Harness'
-        shutil.copytree(ROOT, self.repo, ignore=shutil.ignore_patterns('.git', '__pycache__', '.generated'))
+        copy_isolated_harness(ROOT, self.repo)
         self.git('init', '-q')
         self.git('config', 'user.name', 'Test Team Member')
         self.git('config', 'user.email', 'test@example.test')

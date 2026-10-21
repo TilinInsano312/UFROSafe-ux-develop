@@ -70,3 +70,7 @@ Store newly delivered project files in `context/inbox/` pending human source app
 ## Updating visual instructions in a shared repository
 
 Read the **Design Customization Guide** in `README.md`. A team member changes `design/DESIGN_CONSTRAINTS.md`, commits the change on their feature branch, requests another member's review, and runs `python tools/design_rules.py check`. Future trusted Codex and Claude Code prompt hooks and the OpenCode plugin reload the **current text** and record its SHA-256 revision in each AI log. A constraint is not verified merely because it was loaded: human reviewers must check the resulting Figma frames, log UX-specific judgments and preserve the Hito 1 → Hito 2 boundary.
+
+## Gate H — continuity of UX implementation across coding agents
+
+All stages use the `handoff/` subsystem. At task start, read `python tools/handoff.py show` after synchronizing teammate changes. At meaningful progress or session close, **record actual actions** (never automatically infer completed work from submitting a prompt), including task ID, state, evidence, AI log reference and next action. Each entry is Git committed to its author's branch. Only a different human can mark an entry evidence-reviewed via `handoff.py verify`. After team PR merges, regenerate shared `CURRENT_HANDOFF.md`, `PROGRESS.md`, `TASKS.md`, `DECISIONS.md` with `handoff.py refresh --commit`. Hito 1 closure still relies on separate UX rubric sign-off; use reviewed Hito 1 handoff as context for Hito 2, not as approval.

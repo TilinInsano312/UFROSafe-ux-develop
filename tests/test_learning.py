@@ -7,6 +7,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from tests.fixture_helpers import copy_isolated_harness
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -16,7 +17,7 @@ class LearningMemoryTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.repo = Path(self.temp.name) / 'UFROSafe_UX_Harness'
-        shutil.copytree(ROOT, self.repo, ignore=shutil.ignore_patterns('.git', '__pycache__', '.generated'))
+        copy_isolated_harness(ROOT, self.repo)
         self.git('init', '-q')
         self.git('config', 'user.name', 'Reporter')
         self.git('config', 'user.email', 'reporter@example.test')

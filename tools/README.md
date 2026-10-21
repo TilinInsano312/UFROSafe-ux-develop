@@ -35,3 +35,12 @@ Neither CLI nor hooks can inspect Figma's server-side design or capture prompts 
 `python tools/design_rules.py check` — validates that `design/DESIGN_CONSTRAINTS.md` includes the mandatory actionable sections, links to patterns/laws/references, and is explicitly required by both agent entrypoints and the Figma prompt. `revision` prints a short SHA-256 prefix; `show` prints current rules. All of these are **structural only**, not a Figma accessibility or usability inspection.
 
 Trusted Codex/Claude hooks and the OpenCode plugin read the **full live design constraints content for each turn** and include it in agent context. Every captured prompt stores `Design constraints revision` alongside its approved-learning revision. Changes should be committed/reviewed by the team before designing with them; read the Design Customization Guide in `README.md`. If the rules cannot be loaded, the agent hook blocks rather than silently proceeding without them.
+
+
+## Handoff CLI
+
+`python tools/handoff.py show` computes live handoff status from the locally merged team records.
+`python tools/handoff.py record --help` creates a task update (isolated Git commit).
+`python tools/handoff.py verify --help` records independent human evidence review.
+`python tools/handoff.py refresh --commit --push` regenerates shared summaries after merging branches.
+`python tools/handoff.py check` validates structural integrity.
