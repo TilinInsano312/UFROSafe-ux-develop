@@ -110,3 +110,6 @@ The initial first-lesson command saved its JSON but could not stage due to Git p
 
 See figma-hito1-state.json for IDs and figma-hito1-audit.json for machine-readable evidence. The JS/JSON construction fragments are historical implementation aids, **not idempotent replay scripts**; do not rerun them against this file without fresh inspection and ID reconciliation. Git evidence is not a Figma version backup.
 
+## Repository validation
+
+`python tools/harness.py audit --mode working` and `python tools/design_rules.py check` both passed. Four prompts remain unreviewed; release is not approved. Implementation evidence was committed as `c93be03` on the UX feature branch, separately from prompt capture and lesson proposal commits.
