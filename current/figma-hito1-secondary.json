@@ -1,0 +1,432 @@
+{
+  "tracking": [
+    {
+      "id": "C01",
+      "title": "Consulta tu reporte",
+      "back": "H00",
+      "intro": "Usa el código que recibiste al enviar.",
+      "blocks": [
+        {
+          "component": "Input/State=Default",
+          "label": "Código de seguimiento",
+          "value": "Ej.: UF-DEMO-24",
+          "to": "C01F"
+        },
+        {
+          "type": "text",
+          "style": "Caption",
+          "text": "Prototipo: toca el campo para usar el código de ejemplo."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Consultar",
+          "to": "C01E"
+        },
+        {
+          "label": "Mis reportes · sesión de ejemplo",
+          "to": "C02",
+          "type": "Text"
+        }
+      ],
+      "nav": "Seguimiento",
+      "source": "Flujo 5:128",
+      "need": "Track without mandatory account",
+      "law": "Recognition: example format; contextual error."
+    },
+    {
+      "id": "C01F",
+      "title": "Consulta tu reporte",
+      "back": "C01",
+      "demo": true,
+      "blocks": [
+        {
+          "component": "Input/State=Filled",
+          "label": "Código de seguimiento",
+          "value": "UF-DEMO-24"
+        },
+        {
+          "type": "text",
+          "style": "Caption",
+          "text": "Código de ejemplo. No consulta un sistema real."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Consultar reporte",
+          "to": "C03"
+        },
+        {
+          "label": "Probar código no encontrado",
+          "to": "C04",
+          "type": "Text"
+        }
+      ],
+      "nav": "Seguimiento",
+      "source": "Flujo 5:128",
+      "need": "Code lookup",
+      "law": "Visible entered value and predictable submit."
+    },
+    {
+      "id": "C01E",
+      "title": "Revisa el código",
+      "back": "C01",
+      "blocks": [
+        {
+          "component": "Input/State=Error",
+          "label": "Código de seguimiento",
+          "value": "Ingresa tu código",
+          "help": "Necesitamos el código para consultar el reporte.",
+          "to": "C01F"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Volver a escribir",
+          "to": "C01",
+          "type": "Secondary"
+        }
+      ],
+      "source": "Flujo 5:128; HD error",
+      "need": "Correct incomplete lookup",
+      "law": "Nielsen: specific field-level recovery."
+    },
+    {
+      "id": "C02",
+      "title": "Mis reportes",
+      "back": "C01",
+      "demo": true,
+      "intro": "Sesión identificada de ejemplo. Acceso institucional pendiente de validación.",
+      "blocks": [
+        {
+          "component": "Choice/State=Default",
+          "label": "UF-DEMO-24 · Reporte recibido",
+          "detail": "Acceso a un edificio · ejemplo",
+          "to": "C03"
+        },
+        {
+          "type": "text",
+          "style": "Caption",
+          "text": "No hay una cuenta real conectada."
+        }
+      ],
+      "nav": "Seguimiento",
+      "source": "Flujo 5:131",
+      "need": "Follow-up in existing-session scenario",
+      "law": "Visibility: simulation disclosed; no new Account flow."
+    },
+    {
+      "id": "C03",
+      "title": "Estado del reporte",
+      "back": "C01F",
+      "demo": true,
+      "blocks": [
+        {
+          "component": "TrackingCode/State=Default",
+          "label": "REPORTE DE EJEMPLO",
+          "value": "UF-DEMO-24",
+          "detail": "Sin información real de personas o incidentes."
+        },
+        {
+          "component": "Status/State=Received",
+          "label": "Reporte recibido",
+          "detail": "Este estado confirma la recepción, no la solución del riesgo."
+        },
+        {
+          "component": "Notice/Tone=Info",
+          "label": "Sin actualización disponible",
+          "detail": "Las etapas de atención y los responsables aún deben validarse."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Consultar otro código",
+          "to": "C01",
+          "type": "Secondary"
+        }
+      ],
+      "nav": "Seguimiento",
+      "source": "Flujo 5:142; OPEN_QUESTIONS",
+      "need": "Truthful follow-up",
+      "law": "Visibility: known receipt separated from unconfirmed resolution."
+    },
+    {
+      "id": "C04",
+      "title": "No encontramos ese código",
+      "back": "C01F",
+      "blocks": [
+        {
+          "component": "Notice/Tone=Error",
+          "label": "Revisa letras y números",
+          "detail": "Comprueba el código y vuelve a intentarlo."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Corregir código",
+          "to": "C01"
+        },
+        {
+          "label": "Volver al inicio",
+          "to": "H00",
+          "type": "Text"
+        }
+      ],
+      "source": "Flujo code lookup; HD error",
+      "need": "Recover from invalid code",
+      "law": "No blame; actionable recovery."
+    }
+  ],
+  "map": [
+    {
+      "id": "B01",
+      "title": "Mapa de riesgos",
+      "back": "H00",
+      "intro": "Consulta ubicaciones aproximadas, sin datos de quienes reportan.",
+      "blocks": [
+        {
+          "component": "Filter/State=Default",
+          "label": "Filtrar mapa",
+          "detail": "Campus y tipo de situación",
+          "to": "B03"
+        },
+        {
+          "component": "Empty/State=Default",
+          "label": "Sin puntos para mostrar",
+          "detail": "Este prototipo no contiene reportes reales. Una vista vacía no indica ausencia de riesgos."
+        },
+        {
+          "component": "Notice/Tone=Info",
+          "label": "Ubicaciones públicas por validar",
+          "detail": "La precisión y la información visible requieren revisión institucional."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Ver estructura de un detalle",
+          "to": "B02",
+          "type": "Secondary"
+        }
+      ],
+      "nav": "Mapa",
+      "source": "Flujo 5:104; public map privacy pending",
+      "need": "Preventive context without false risk data",
+      "law": "Visibility: empty state with meaning and safe privacy.",
+      "tradeoff": "No fictional basemap or risk markers; geographic data pending."
+    },
+    {
+      "id": "B02",
+      "title": "Detalle de ubicación",
+      "back": "B01",
+      "demo": true,
+      "intro": "Estructura de ejemplo, no un riesgo reportado.",
+      "blocks": [
+        {
+          "component": "MapMarker/State=Default",
+          "label": "Ubicación aproximada",
+          "detail": "Lugar público por validar"
+        },
+        {
+          "type": "row",
+          "label": "Tipo de situación",
+          "value": "Sin información disponible"
+        },
+        {
+          "component": "Notice/Tone=Info",
+          "label": "Sin datos personales",
+          "detail": "Esta vista no incluye nombre, foto ni descripción del reporte original."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Volver al mapa",
+          "to": "B01",
+          "type": "Secondary"
+        }
+      ],
+      "source": "Flujo 5:107",
+      "need": "Privacy-preserving detail",
+      "law": "Data minimization; location never presented as verified."
+    },
+    {
+      "id": "B03",
+      "title": "Filtrar mapa",
+      "back": "B01",
+      "blocks": [
+        {
+          "component": "Filter/State=Selected",
+          "label": "✓ Todos los campus",
+          "detail": "Catálogo de campus por validar",
+          "to": "B03S"
+        },
+        {
+          "component": "Filter/State=Selected",
+          "label": "✓ Todas las categorías",
+          "detail": "Toca para ver un filtro de ejemplo",
+          "to": "B03S"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Aplicar filtros",
+          "to": "B01"
+        },
+        {
+          "label": "Restablecer",
+          "to": "B03",
+          "type": "Text"
+        }
+      ],
+      "source": "Flujo 5:110",
+      "need": "Manage map scope",
+      "law": "Recognition and reset; no invented campus list."
+    },
+    {
+      "id": "B03S",
+      "title": "Filtrar mapa",
+      "back": "B03",
+      "demo": true,
+      "blocks": [
+        {
+          "component": "Filter/State=Selected",
+          "label": "✓ Todos los campus",
+          "detail": "Selección de ejemplo"
+        },
+        {
+          "component": "Filter/State=Selected",
+          "label": "✓ Caída o resbalón",
+          "detail": "Categoría propuesta, pendiente de validación"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Aplicar filtro de ejemplo",
+          "to": "B04"
+        },
+        {
+          "label": "Restablecer",
+          "to": "B03",
+          "type": "Text"
+        }
+      ],
+      "source": "Flujo 5:110",
+      "need": "Visible selected filter",
+      "law": "Selection shown by text and check, not color alone."
+    },
+    {
+      "id": "B04",
+      "title": "Sin resultados con este filtro",
+      "back": "B03S",
+      "demo": true,
+      "blocks": [
+        {
+          "component": "Filter/State=Selected",
+          "label": "Caída o resbalón",
+          "detail": "Filtro de ejemplo",
+          "to": "B03S"
+        },
+        {
+          "component": "Empty/State=Default",
+          "label": "No hay puntos disponibles",
+          "detail": "Puedes quitar el filtro. Esto no confirma que el campus esté libre de riesgos."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Quitar filtro",
+          "to": "B01",
+          "type": "Secondary"
+        }
+      ],
+      "nav": "Mapa",
+      "source": "Flujo 5:110; HD empty state",
+      "need": "Recover from no results",
+      "law": "Clear empty-state semantics."
+    }
+  ],
+  "errors": [
+    {
+      "id": "X01",
+      "title": "No pudimos enviar el reporte",
+      "back": "A06",
+      "demo": true,
+      "blocks": [
+        {
+          "component": "Notice/Tone=Error",
+          "label": "Revisa tu conexión",
+          "detail": "El reporte no fue recibido. Vuelve a intentarlo cuando tengas conexión."
+        },
+        {
+          "type": "text",
+          "text": "No se promete envío automático ni almacenamiento sin conexión."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Reintentar envío",
+          "to": "A07"
+        },
+        {
+          "label": "Volver a revisar",
+          "to": "A06",
+          "type": "Text"
+        }
+      ],
+      "source": "HD recovery for 5:85; offline pending",
+      "need": "Know submission failed and recover",
+      "law": "System status and actionable error, no offline claim."
+    },
+    {
+      "id": "X02",
+      "title": "Seguimiento no disponible",
+      "back": "C01F",
+      "blocks": [
+        {
+          "component": "Notice/Tone=Error",
+          "label": "No pudimos consultar el estado",
+          "detail": "Comprueba tu conexión y vuelve a intentarlo."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Reintentar consulta",
+          "to": "C03"
+        },
+        {
+          "label": "Volver",
+          "to": "C01",
+          "type": "Text"
+        }
+      ],
+      "source": "HD recovery for 5:142",
+      "need": "Lookup error recovery",
+      "law": "Nielsen: understandable error and retry."
+    },
+    {
+      "id": "X03",
+      "title": "Mapa no disponible",
+      "back": "B01",
+      "blocks": [
+        {
+          "component": "Notice/Tone=Error",
+          "label": "No pudimos cargar la información",
+          "detail": "No interpretes esta pantalla como ausencia de riesgos."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Reintentar",
+          "to": "B01"
+        },
+        {
+          "label": "Volver al inicio",
+          "to": "H00",
+          "type": "Text"
+        }
+      ],
+      "source": "HD recovery for 5:104",
+      "need": "Avoid false safety interpretation",
+      "law": "Truthful system status and recovery."
+    }
+  ]
+}

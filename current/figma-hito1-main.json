@@ -1,0 +1,660 @@
+[
+  {
+    "id": "H00",
+    "title": "Cuidemos el campus,\nantes del accidente.",
+    "kicker": "COMUNIDAD UFRO",
+    "intro": "Un casi accidente no causó daño, pero pudo hacerlo. Tu reporte ayuda a visibilizarlo.",
+    "blocks": [
+      {
+        "type": "brand"
+      },
+      {
+        "component": "Notice/Tone=Info",
+        "label": "Prevenir empieza por contar",
+        "detail": "Reporta una situación de riesgo sin buscar culpables."
+      }
+    ],
+    "actions": [
+      {
+        "label": "Reportar casi accidente",
+        "to": "A00"
+      },
+      {
+        "label": "¿Es una emergencia?",
+        "to": "E00",
+        "type": "Text"
+      }
+    ],
+    "nav": "Inicio",
+    "source": "Flujo 5:5; CJM 8:3; Personas 1–2",
+    "need": "Rapid campus reporting",
+    "law": "Fitts: full-width 56 px CTA; Von Restorff: one dominant action."
+  },
+  {
+    "id": "A00",
+    "title": "Primero, tu seguridad",
+    "back": "H00",
+    "intro": "¿Hay una emergencia o alguien necesita ayuda inmediata?",
+    "blocks": [
+      {
+        "component": "Notice/Tone=Warning",
+        "label": "Este reporte no atiende emergencias",
+        "detail": "No te expongas para tomar fotos o registrar lo ocurrido."
+      }
+    ],
+    "actions": [
+      {
+        "label": "No, reportar casi accidente",
+        "to": "A01"
+      },
+      {
+        "label": "Sí, necesito ayuda inmediata",
+        "to": "E00",
+        "type": "Secondary"
+      }
+    ],
+    "source": "Flujo 5:38–5:44",
+    "need": "Avoid misusing reporting in an emergency",
+    "law": "Nielsen: separate emergency handoff before form.",
+    "tradeoff": "One added decision prevents unsafe routing."
+  },
+  {
+    "id": "E00",
+    "title": "Busca ayuda inmediata",
+    "back": "A00",
+    "intro": "Aléjate del peligro si puedes hacerlo sin exponerte.",
+    "blocks": [
+      {
+        "component": "Notice/Tone=Warning",
+        "label": "UFROSafe no es un servicio de emergencia",
+        "detail": "Usa los canales de emergencia que tengas disponibles. No esperes una respuesta a este reporte."
+      },
+      {
+        "type": "text",
+        "text": "No se incluye un teléfono UFRO hasta validar el canal oficial con la institución."
+      }
+    ],
+    "actions": [
+      {
+        "label": "Volver al inicio",
+        "to": "H00"
+      }
+    ],
+    "source": "Flujo 5:44; OPEN_QUESTIONS",
+    "need": "Distinct emergency handling",
+    "law": "Error prevention: no unverified telephone or promised response."
+  },
+  {
+    "id": "A01",
+    "title": "Elige cómo reportar",
+    "step": 1,
+    "back": "A00",
+    "intro": "Decide antes de compartir información.",
+    "blocks": [
+      {
+        "component": "Choice/State=Default",
+        "label": "Sin identificarme",
+        "detail": "No pediremos tu nombre. Evita datos que puedan identificarte en el relato o la foto.",
+        "to": "A02"
+      },
+      {
+        "component": "Choice/State=Default",
+        "label": "Con mi identidad",
+        "detail": "Tu reporte se vincularía a tu cuenta. Requiere validar el acceso institucional.",
+        "to": "A02I"
+      },
+      {
+        "type": "text",
+        "style": "Caption",
+        "text": "Las condiciones de privacidad y el tratamiento de metadatos requieren validación institucional."
+      }
+    ],
+    "source": "Flujo 5:47; CJM 8:3",
+    "need": "Trust before sensitive input",
+    "law": "Gestalt: consequences beside each choice; Hick: two explicit options.",
+    "tradeoff": "Honest limits add copy but avoid absolute anonymity claims."
+  },
+  {
+    "id": "A02",
+    "title": "Antes de continuar",
+    "step": 1,
+    "back": "A01",
+    "intro": "No te pediremos nombre ni inicio de sesión en este recorrido.",
+    "blocks": [
+      {
+        "component": "Notice/Tone=Info",
+        "label": "Cuida lo que compartes",
+        "detail": "Evita nombres, rostros, credenciales y detalles que te identifiquen."
+      },
+      {
+        "type": "text",
+        "text": "Esta elección no garantiza anonimato técnico absoluto. Las condiciones de privacidad deben confirmarse."
+      }
+    ],
+    "actions": [
+      {
+        "label": "Continuar sin identificarme",
+        "to": "A03"
+      },
+      {
+        "label": "Cambiar opción",
+        "to": "A01",
+        "type": "Text"
+      }
+    ],
+    "source": "Flujo 5:58; CJM 8:3",
+    "need": "Understand privacy limits",
+    "law": "Nielsen: informed choice before collecting content."
+  },
+  {
+    "id": "A02I",
+    "title": "Reporte con identidad",
+    "step": 1,
+    "back": "A01",
+    "demo": true,
+    "intro": "Vista de ejemplo para una sesión identificada.",
+    "blocks": [
+      {
+        "component": "Notice/Tone=Info",
+        "label": "Acceso institucional por validar",
+        "detail": "Este prototipo no inicia sesión ni recoge datos personales. El vínculo con la cuenta es una propuesta."
+      }
+    ],
+    "actions": [
+      {
+        "label": "Explorar ejemplo identificado",
+        "to": "A03I"
+      },
+      {
+        "label": "Reportar sin identificarme",
+        "to": "A02",
+        "type": "Text"
+      }
+    ],
+    "source": "Flujo A1 identified branch; OPEN_QUESTIONS",
+    "need": "Inspect identity choice without inventing auth",
+    "law": "Visibility: clearly marked simulated session.",
+    "tradeoff": "No extra Account flow; integration remains pending."
+  },
+  {
+    "id": "A03",
+    "title": "¿Dónde ocurrió?",
+    "step": 2,
+    "back": "A02",
+    "intro": "Indica un lugar reconocible del campus.",
+    "blocks": [
+      {
+        "component": "Location/State=Default",
+        "label": "Usar mi ubicación",
+        "detail": "Puedes elegir escribir el lugar sin dar permiso.",
+        "to": "A03D"
+      },
+      {
+        "component": "Input/State=Default",
+        "label": "Lugar o referencia",
+        "value": "Ej.: acceso a un edificio",
+        "to": "A03S"
+      },
+      {
+        "type": "text",
+        "style": "Caption",
+        "text": "En este prototipo, toca el campo para cargar un ejemplo."
+      }
+    ],
+    "actions": [
+      {
+        "label": "Continuar",
+        "to": "A03E"
+      }
+    ],
+    "source": "Flujo 5:70; Persona 1",
+    "need": "Quick location without mandatory geolocation",
+    "law": "Jakob: familiar field; user control: manual alternative."
+  },
+  {
+    "id": "A03S",
+    "title": "Confirma el lugar",
+    "step": 2,
+    "back": "A03",
+    "demo": true,
+    "blocks": [
+      {
+        "component": "Location/State=Selected",
+        "label": "✓ Lugar seleccionado",
+        "detail": "Acceso a un edificio · ejemplo"
+      },
+      {
+        "component": "Input/State=Filled",
+        "label": "Referencia (opcional)",
+        "value": "Junto a la entrada · ejemplo"
+      }
+    ],
+    "actions": [
+      {
+        "label": "Confirmar ubicación",
+        "to": "A04"
+      },
+      {
+        "label": "Cambiar ubicación",
+        "to": "A03",
+        "type": "Text"
+      }
+    ],
+    "source": "Flujo 5:70",
+    "need": "Recognize and correct location",
+    "law": "Recognition over recall: selected place visible."
+  },
+  {
+    "id": "A03D",
+    "title": "Puedes escribir el lugar",
+    "step": 2,
+    "back": "A03",
+    "blocks": [
+      {
+        "component": "Notice/Tone=Info",
+        "label": "Ubicación no disponible",
+        "detail": "No necesitas activar el permiso para continuar."
+      },
+      {
+        "component": "Input/State=Default",
+        "label": "Lugar o referencia",
+        "value": "Toca para usar un ejemplo",
+        "to": "A03S"
+      }
+    ],
+    "actions": [
+      {
+        "label": "Volver",
+        "to": "A03",
+        "type": "Secondary"
+      }
+    ],
+    "source": "Flujo location; context permissions pending",
+    "need": "Recover from denied/unavailable location",
+    "law": "User control: no permission trap."
+  },
+  {
+    "id": "A03E",
+    "title": "Falta indicar el lugar",
+    "step": 2,
+    "back": "A03",
+    "blocks": [
+      {
+        "component": "Input/State=Error",
+        "label": "Lugar o referencia",
+        "value": "Escribe un lugar reconocible",
+        "help": "Indica dónde ocurrió para continuar.",
+        "to": "A03S"
+      }
+    ],
+    "actions": [
+      {
+        "label": "Elegir ubicación",
+        "to": "A03",
+        "type": "Secondary"
+      }
+    ],
+    "source": "Flujo 5:70; HD error state",
+    "need": "Recover from required-field error",
+    "law": "Nielsen: specific inline error, no blame."
+  },
+  {
+    "id": "A04",
+    "title": "¿Qué pudo ocurrir?",
+    "step": 3,
+    "back": "A03S",
+    "intro": "Elige la opción más cercana. Categorías propuestas para revisión.",
+    "blocks": [
+      {
+        "component": "Category/State=Default",
+        "label": "Caída o resbalón",
+        "detail": "Piso, escalera o desnivel",
+        "to": "A04S"
+      },
+      {
+        "component": "Category/State=Default",
+        "label": "Golpe o choque",
+        "detail": "Objeto, estructura u obstáculo",
+        "to": "A04G"
+      },
+      {
+        "component": "Category/State=Default",
+        "label": "Otra situación",
+        "detail": "No encaja en las opciones anteriores",
+        "to": "A04O"
+      }
+    ],
+    "source": "Flujo 5:79; category vocabulary pending",
+    "need": "Recognizable categories",
+    "law": "Hick: three proposed groups; no departmental knowledge.",
+    "tradeoff": "Vocabulary is a proposal, not institutionally endorsed."
+  },
+  {
+    "id": "A04S",
+    "title": "Caída o resbalón",
+    "step": 3,
+    "back": "A04",
+    "blocks": [
+      {
+        "component": "Category/State=Selected",
+        "label": "✓ Caída o resbalón",
+        "detail": "Puedes cambiarlo antes de enviar."
+      }
+    ],
+    "actions": [
+      {
+        "label": "Continuar",
+        "to": "A05"
+      },
+      {
+        "label": "Cambiar categoría",
+        "to": "A04",
+        "type": "Text"
+      }
+    ],
+    "source": "Flujo 5:79",
+    "need": "Confirm category",
+    "law": "Selection shown with check and label, not color alone."
+  },
+  {
+    "id": "A04G",
+    "title": "Golpe o choque",
+    "step": 3,
+    "back": "A04",
+    "blocks": [
+      {
+        "component": "Category/State=Selected",
+        "label": "✓ Golpe o choque",
+        "detail": "Escenario alternativo del prototipo."
+      },
+      {
+        "type": "text",
+        "text": "El recorrido principal de prueba utiliza «Caída o resbalón». Cambia la opción para continuar ese ejemplo."
+      }
+    ],
+    "actions": [
+      {
+        "label": "Cambiar categoría",
+        "to": "A04",
+        "type": "Secondary"
+      }
+    ],
+    "source": "Flujo 5:79",
+    "need": "Alternative selection feedback",
+    "law": "Visibility of selection; prototype scope explicit."
+  },
+  {
+    "id": "A04O",
+    "title": "Otra situación",
+    "step": 3,
+    "back": "A04",
+    "blocks": [
+      {
+        "component": "Category/State=Selected",
+        "label": "✓ Otra situación",
+        "detail": "Escenario alternativo del prototipo."
+      },
+      {
+        "type": "text",
+        "text": "El recorrido principal de prueba utiliza «Caída o resbalón». Cambia la opción para continuar ese ejemplo."
+      }
+    ],
+    "actions": [
+      {
+        "label": "Cambiar categoría",
+        "to": "A04",
+        "type": "Secondary"
+      }
+    ],
+    "source": "Flujo 5:79",
+    "need": "Alternative category feedback",
+    "law": "Visible selection and return path."
+  },
+  {
+    "id": "A05",
+    "title": "Cuenta lo esencial",
+    "step": 4,
+    "back": "A04S",
+    "intro": "La foto y la descripción son opcionales.",
+    "blocks": [
+      {
+        "component": "Input/State=Default",
+        "label": "Descripción breve (opcional)",
+        "value": "¿Qué viste? Evita datos personales.",
+        "to": "A05T"
+      },
+      {
+        "component": "Evidence/State=Default",
+        "label": "Agregar foto (opcional)",
+        "detail": "No te expongas. Evita rostros y credenciales.",
+        "to": "A05P"
+      },
+      {
+        "type": "text",
+        "style": "Caption",
+        "text": "Puedes continuar solo con el lugar y la categoría."
+      }
+    ],
+    "actions": [
+      {
+        "label": "Revisar sin foto",
+        "to": "A06"
+      }
+    ],
+    "source": "Flujo 5:82; Canvas",
+    "need": "Minimal effort and optional evidence",
+    "law": "User freedom: no photo or lengthy text required."
+  },
+  {
+    "id": "A05T",
+    "title": "Descripción agregada",
+    "step": 4,
+    "back": "A05",
+    "demo": true,
+    "blocks": [
+      {
+        "component": "Input/State=Filled",
+        "label": "Descripción breve (opcional)",
+        "value": "Superficie resbaladiza junto a la entrada. · Ejemplo"
+      },
+      {
+        "component": "Evidence/State=Default",
+        "label": "Agregar foto (opcional)",
+        "detail": "No es necesaria para continuar.",
+        "to": "A05P"
+      }
+    ],
+    "actions": [
+      {
+        "label": "Revisar reporte",
+        "to": "A06T"
+      },
+      {
+        "label": "Quitar descripción",
+        "to": "A05",
+        "type": "Text"
+      }
+    ],
+    "source": "Flujo 5:82",
+    "need": "Short evidence entry",
+    "law": "Editable optional text; simulated input labeled."
+  },
+  {
+    "id": "A05P",
+    "title": "Foto opcional",
+    "step": 4,
+    "back": "A05",
+    "blocks": [
+      {
+        "component": "Notice/Tone=Info",
+        "label": "Cámara no conectada",
+        "detail": "Este prototipo no captura ni sube imágenes."
+      },
+      {
+        "component": "Evidence/State=Error",
+        "label": "No se agregó una foto",
+        "detail": "Puedes reintentar en la app implementada o continuar sin ella."
+      }
+    ],
+    "actions": [
+      {
+        "label": "Continuar sin foto",
+        "to": "A06"
+      },
+      {
+        "label": "Volver a la descripción",
+        "to": "A05",
+        "type": "Text"
+      }
+    ],
+    "source": "Flujo 5:82; HD error state",
+    "need": "Evidence failure does not block report",
+    "law": "Recovery and truthful capability."
+  },
+  {
+    "id": "A06",
+    "title": "Revisa antes de enviar",
+    "step": 5,
+    "back": "A05",
+    "demo": true,
+    "blocks": [
+      {
+        "type": "row",
+        "label": "Privacidad",
+        "value": "Sin identificarme",
+        "to": "A01"
+      },
+      {
+        "type": "row",
+        "label": "Ubicación",
+        "value": "Acceso a un edificio · ejemplo",
+        "to": "A03"
+      },
+      {
+        "type": "row",
+        "label": "Categoría",
+        "value": "Caída o resbalón",
+        "to": "A04"
+      },
+      {
+        "type": "text",
+        "style": "Caption",
+        "text": "Sin foto ni descripción. Puedes volver para agregarlas."
+      }
+    ],
+    "actions": [
+      {
+        "label": "Enviar reporte",
+        "to": "A07"
+      }
+    ],
+    "source": "Flujo 5:85",
+    "need": "Catch mistakes before submission",
+    "law": "Nielsen: editable summary before send."
+  },
+  {
+    "id": "A06T",
+    "title": "Revisa antes de enviar",
+    "step": 5,
+    "back": "A05T",
+    "demo": true,
+    "blocks": [
+      {
+        "type": "row",
+        "label": "Privacidad",
+        "value": "Sin identificarme",
+        "to": "A01"
+      },
+      {
+        "type": "row",
+        "label": "Ubicación",
+        "value": "Acceso a un edificio · ejemplo",
+        "to": "A03"
+      },
+      {
+        "type": "row",
+        "label": "Categoría",
+        "value": "Caída o resbalón",
+        "to": "A04"
+      },
+      {
+        "type": "text",
+        "style": "Caption",
+        "text": "Descripción: superficie resbaladiza junto a la entrada. · Ejemplo"
+      }
+    ],
+    "actions": [
+      {
+        "label": "Enviar reporte",
+        "to": "A07"
+      }
+    ],
+    "source": "Flujo 5:85",
+    "need": "Review optional description",
+    "law": "Recognition and edit before send."
+  },
+  {
+    "id": "A07",
+    "title": "Enviando reporte…",
+    "back": "A06",
+    "demo": true,
+    "blocks": [
+      {
+        "component": "Loading/State=Default",
+        "label": "Envío simulado",
+        "detail": "No se está enviando información a UFRO."
+      }
+    ],
+    "actions": [
+      {
+        "label": "Ver confirmación de ejemplo",
+        "to": "A08"
+      },
+      {
+        "label": "Probar error de conexión",
+        "to": "X01",
+        "type": "Text"
+      }
+    ],
+    "source": "Flujo 5:85–5:88",
+    "need": "Visible sending feedback",
+    "law": "Nielsen: explicit progress and no silent success."
+  },
+  {
+    "id": "A08",
+    "title": "Reporte recibido",
+    "back": "H00",
+    "demo": true,
+    "blocks": [
+      {
+        "component": "Status/State=Received",
+        "label": "Gracias por ayudar a prevenir",
+        "detail": "Recibido no significa que el riesgo esté resuelto."
+      },
+      {
+        "component": "TrackingCode/State=Default",
+        "label": "CÓDIGO DE SEGUIMIENTO",
+        "value": "UF-DEMO-24",
+        "detail": "Código de ejemplo · no corresponde a un reporte real."
+      },
+      {
+        "type": "text",
+        "text": "Guarda este código para consultar el reporte."
+      }
+    ],
+    "actions": [
+      {
+        "label": "Ver seguimiento",
+        "to": "C03"
+      },
+      {
+        "label": "Volver al inicio",
+        "to": "H00",
+        "type": "Text"
+      }
+    ],
+    "source": "Flujo 5:88; CJM last phase",
+    "need": "Useful closure",
+    "law": "Peak-End: receipt, tracking code, next action."
+  }
+]

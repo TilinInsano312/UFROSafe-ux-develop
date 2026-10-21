@@ -1,0 +1,17 @@
+{
+  "id": "ERR-20261021T031535Z-4d86ce1502",
+  "status": "proposed",
+  "applies_to": "both",
+  "title": "Wrapped text and header lost auto-height",
+  "observed_error": "Figma frame 49:2 showed the two-line title overlapping its intro and the app header clipped to 1 px in the first screenshot.",
+  "root_cause": "The builder called resize after textAutoResize and changed header layoutMode without restoring vertical HUG.",
+  "correction": "Set textAutoResize HEIGHT after resize and restore vertical HUG; updated all created text and app headers. Verified corrected prototype frame 53:1180 by screenshot and bounds audit.",
+  "future_instruction": "For HD text, resize before setting textAutoResize HEIGHT and vertical HUG; after changing container direction, restore intended HUG sizing. Inspect the longest title and header at mobile scale before cloning screens.",
+  "evidence": "https://www.figma.com/design/bRo8jpToOllqF5iKzCZG5N/UFROSafe?node-id=53-1180",
+  "source_log": "AI-20261021T025813Z-2eb665194d6e",
+  "reported_by": "Codex (agent proposal)",
+  "reported_at_utc": "2026-10-21T03:15:35+00:00",
+  "reviewed_by": null,
+  "reviewed_at_utc": null,
+  "review_reason": null
+}

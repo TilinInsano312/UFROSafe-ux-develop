@@ -1,0 +1,2549 @@
+{
+  "kind": "Agent structural inspection; not human acceptance or a user test",
+  "date": "2026-10-21",
+  "screens": [
+    {
+      "key": "H00",
+      "id": "53:1180",
+      "width": 390,
+      "height": 844,
+      "descendants": 34,
+      "types": {
+        "FRAME": 7,
+        "TEXT": 12,
+        "VECTOR": 11,
+        "INSTANCE": 4
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1202",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "SET_VARIABLE",
+              "variableId": "VariableID:53:1937",
+              "variableValue": {
+                "value": "Sin identificarme",
+                "type": "STRING",
+                "resolvedType": "STRING"
+              }
+            },
+            {
+              "type": "SET_VARIABLE",
+              "variableId": "VariableID:53:1938",
+              "variableValue": {
+                "value": "Caída o resbalón",
+                "type": "STRING",
+                "resolvedType": "STRING"
+              }
+            },
+            {
+              "type": "SET_VARIABLE",
+              "variableId": "VariableID:56:290",
+              "variableValue": {
+                "value": "Sin descripción",
+                "type": "STRING",
+                "resolvedType": "STRING"
+              }
+            },
+            {
+              "type": "NODE",
+              "destinationId": "53:1215",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1203",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1232",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1204;47:179",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1647",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1204;47:181",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1776",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A00",
+      "id": "53:1215",
+      "width": 390,
+      "height": 844,
+      "descendants": 16,
+      "types": {
+        "FRAME": 3,
+        "TEXT": 9,
+        "INSTANCE": 4
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1219",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1225",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1248",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1226",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1232",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "E00",
+      "id": "53:1232",
+      "width": 390,
+      "height": 844,
+      "descendants": 15,
+      "types": {
+        "FRAME": 3,
+        "TEXT": 9,
+        "INSTANCE": 3
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1236",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1215",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1243",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A01",
+      "id": "53:1248",
+      "width": 390,
+      "height": 844,
+      "descendants": 20,
+      "types": {
+        "FRAME": 4,
+        "TEXT": 11,
+        "INSTANCE": 4,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1252",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1215",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1257",
+          "w": 358,
+          "h": 94,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1269",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1258",
+          "w": 358,
+          "h": 94,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1291",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A02",
+      "id": "53:1269",
+      "width": 390,
+      "height": 844,
+      "descendants": 21,
+      "types": {
+        "FRAME": 4,
+        "TEXT": 11,
+        "INSTANCE": 5,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1273",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1248",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1281",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "SET_VARIABLE",
+              "variableId": "VariableID:53:1937",
+              "variableValue": {
+                "value": "Sin identificarme",
+                "type": "STRING",
+                "resolvedType": "STRING"
+              }
+            },
+            {
+              "type": "NODE",
+              "destinationId": "53:1312",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1282",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1248",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A02I",
+      "id": "53:1291",
+      "width": 390,
+      "height": 844,
+      "descendants": 20,
+      "types": {
+        "FRAME": 4,
+        "TEXT": 10,
+        "INSTANCE": 5,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1295",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1248",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1302",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "SET_VARIABLE",
+              "variableId": "VariableID:53:1937",
+              "variableValue": {
+                "value": "Con mi identidad · ejemplo",
+                "type": "STRING",
+                "resolvedType": "STRING"
+              }
+            },
+            {
+              "type": "NODE",
+              "destinationId": "53:1312",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1303",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1269",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A03",
+      "id": "53:1312",
+      "width": 390,
+      "height": 844,
+      "descendants": 22,
+      "types": {
+        "FRAME": 4,
+        "TEXT": 12,
+        "INSTANCE": 5,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1316",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1269",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1321",
+          "w": 358,
+          "h": 78,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1358",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1322",
+          "w": 358,
+          "h": 86,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1335",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1325",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1379",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A03S",
+      "id": "53:1335",
+      "width": 390,
+      "height": 844,
+      "descendants": 22,
+      "types": {
+        "FRAME": 4,
+        "TEXT": 11,
+        "INSTANCE": 6,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1339",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1312",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1346",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1398",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1347",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1312",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A03D",
+      "id": "53:1358",
+      "width": 390,
+      "height": 844,
+      "descendants": 20,
+      "types": {
+        "FRAME": 4,
+        "TEXT": 10,
+        "INSTANCE": 5,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1362",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1312",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1367",
+          "w": 358,
+          "h": 86,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1335",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1369",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1312",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A03E",
+      "id": "53:1379",
+      "width": 390,
+      "height": 844,
+      "descendants": 18,
+      "types": {
+        "FRAME": 4,
+        "TEXT": 9,
+        "INSTANCE": 4,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1383",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1312",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1387",
+          "w": 358,
+          "h": 110,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1335",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1389",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1312",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A04",
+      "id": "53:1398",
+      "width": 390,
+      "height": 844,
+      "descendants": 22,
+      "types": {
+        "FRAME": 4,
+        "TEXT": 12,
+        "INSTANCE": 5,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1402",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1335",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1407",
+          "w": 358,
+          "h": 78,
+          "actions": [
+            {
+              "type": "SET_VARIABLE",
+              "variableId": "VariableID:53:1938",
+              "variableValue": {
+                "value": "Caída o resbalón",
+                "type": "STRING",
+                "resolvedType": "STRING"
+              }
+            },
+            {
+              "type": "NODE",
+              "destinationId": "53:1421",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1408",
+          "w": 358,
+          "h": 78,
+          "actions": [
+            {
+              "type": "SET_VARIABLE",
+              "variableId": "VariableID:53:1938",
+              "variableValue": {
+                "value": "Golpe o choque",
+                "type": "STRING",
+                "resolvedType": "STRING"
+              }
+            },
+            {
+              "type": "NODE",
+              "destinationId": "53:1441",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1409",
+          "w": 358,
+          "h": 78,
+          "actions": [
+            {
+              "type": "SET_VARIABLE",
+              "variableId": "VariableID:53:1938",
+              "variableValue": {
+                "value": "Otra situación",
+                "type": "STRING",
+                "resolvedType": "STRING"
+              }
+            },
+            {
+              "type": "NODE",
+              "destinationId": "53:1460",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A04S",
+      "id": "53:1421",
+      "width": 390,
+      "height": 844,
+      "descendants": 19,
+      "types": {
+        "FRAME": 4,
+        "TEXT": 9,
+        "INSTANCE": 5,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1425",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1398",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1431",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1479",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1432",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1398",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A04G",
+      "id": "53:1441",
+      "width": 390,
+      "height": 844,
+      "descendants": 20,
+      "types": {
+        "FRAME": 4,
+        "TEXT": 10,
+        "INSTANCE": 5,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1445",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1398",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1452",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1398",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1939",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1479",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A04O",
+      "id": "53:1460",
+      "width": 390,
+      "height": 844,
+      "descendants": 20,
+      "types": {
+        "FRAME": 4,
+        "TEXT": 10,
+        "INSTANCE": 5,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1464",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1398",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1471",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1398",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1941",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1479",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A05",
+      "id": "53:1479",
+      "width": 390,
+      "height": 844,
+      "descendants": 22,
+      "types": {
+        "FRAME": 4,
+        "TEXT": 12,
+        "INSTANCE": 5,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1483",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1421",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1488",
+          "w": 358,
+          "h": 86,
+          "actions": [
+            {
+              "type": "SET_VARIABLE",
+              "variableId": "VariableID:56:290",
+              "variableValue": {
+                "value": "Superficie resbaladiza junto a la entrada. · Ejemplo",
+                "type": "STRING",
+                "resolvedType": "STRING"
+              }
+            },
+            {
+              "type": "NODE",
+              "destinationId": "53:1502",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1489",
+          "w": 358,
+          "h": 78,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1525",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1492",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1548",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A05T",
+      "id": "53:1502",
+      "width": 390,
+      "height": 844,
+      "descendants": 22,
+      "types": {
+        "FRAME": 4,
+        "TEXT": 11,
+        "INSTANCE": 6,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1506",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1479",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1511",
+          "w": 358,
+          "h": 78,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1525",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1513",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1579",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1514",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "SET_VARIABLE",
+              "variableId": "VariableID:56:290",
+              "variableValue": {
+                "value": "Sin descripción",
+                "type": "STRING",
+                "resolvedType": "STRING"
+              }
+            },
+            {
+              "type": "NODE",
+              "destinationId": "53:1479",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A05P",
+      "id": "53:1525",
+      "width": 390,
+      "height": 844,
+      "descendants": 22,
+      "types": {
+        "FRAME": 4,
+        "TEXT": 11,
+        "INSTANCE": 6,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1529",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1479",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1536",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1548",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1537",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1479",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A06",
+      "id": "53:1548",
+      "width": 390,
+      "height": 844,
+      "descendants": 31,
+      "types": {
+        "FRAME": 7,
+        "TEXT": 17,
+        "INSTANCE": 6,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1552",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1479",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1559",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1248",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1563",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1312",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1567",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1398",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1570",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1610",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A06T",
+      "id": "53:1579",
+      "width": 390,
+      "height": 844,
+      "descendants": 31,
+      "types": {
+        "FRAME": 7,
+        "TEXT": 17,
+        "INSTANCE": 6,
+        "RECTANGLE": 1
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1583",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1502",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1590",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1248",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1594",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1312",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1598",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1398",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1601",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1610",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A07",
+      "id": "53:1610",
+      "width": 390,
+      "height": 844,
+      "descendants": 15,
+      "types": {
+        "FRAME": 3,
+        "TEXT": 8,
+        "INSTANCE": 4
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1614",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1548",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1619",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1626",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1620",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1887",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "A08",
+      "id": "53:1626",
+      "width": 390,
+      "height": 844,
+      "descendants": 20,
+      "types": {
+        "FRAME": 3,
+        "TEXT": 12,
+        "INSTANCE": 5
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1630",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1637",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1732",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1638",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "C01",
+      "id": "53:1647",
+      "width": 390,
+      "height": 844,
+      "descendants": 24,
+      "types": {
+        "FRAME": 6,
+        "TEXT": 13,
+        "INSTANCE": 5
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1651",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1655",
+          "w": 358,
+          "h": 86,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1672",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1658",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1696",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1659",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1711",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1660;47:184",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1660;47:188",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1776",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "C01F",
+      "id": "53:1672",
+      "width": 390,
+      "height": 844,
+      "descendants": 23,
+      "types": {
+        "FRAME": 6,
+        "TEXT": 12,
+        "INSTANCE": 5
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1676",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1647",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1682",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1732",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1683",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1760",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1684;47:184",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1684;47:186",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1647",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1684;47:188",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1776",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "C01E",
+      "id": "53:1696",
+      "width": 390,
+      "height": 844,
+      "descendants": 14,
+      "types": {
+        "FRAME": 3,
+        "TEXT": 8,
+        "INSTANCE": 3
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1700",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1647",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1703",
+          "w": 358,
+          "h": 110,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1672",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1705",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1647",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "C02",
+      "id": "53:1711",
+      "width": 390,
+      "height": 844,
+      "descendants": 20,
+      "types": {
+        "FRAME": 6,
+        "TEXT": 11,
+        "INSTANCE": 3
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1715",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1647",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1719",
+          "w": 358,
+          "h": 78,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1732",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1722;47:184",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1722;47:186",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1647",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1722;47:188",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1776",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "C03",
+      "id": "53:1732",
+      "width": 390,
+      "height": 844,
+      "descendants": 27,
+      "types": {
+        "FRAME": 6,
+        "TEXT": 15,
+        "INSTANCE": 6
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1736",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1672",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1743",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1647",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1744;47:184",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1744;47:186",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1647",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1744;47:188",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1776",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "C04",
+      "id": "53:1760",
+      "width": 390,
+      "height": 844,
+      "descendants": 15,
+      "types": {
+        "FRAME": 3,
+        "TEXT": 8,
+        "INSTANCE": 4
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1764",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1672",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1769",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1647",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1770",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "B01",
+      "id": "53:1776",
+      "width": 390,
+      "height": 844,
+      "descendants": 27,
+      "types": {
+        "FRAME": 6,
+        "TEXT": 15,
+        "INSTANCE": 6
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1780",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1784",
+          "w": 358,
+          "h": 78,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1825",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1788",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1804",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1789;47:191",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1789;47:193",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1647",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "B02",
+      "id": "53:1804",
+      "width": 390,
+      "height": 844,
+      "descendants": 20,
+      "types": {
+        "FRAME": 4,
+        "TEXT": 12,
+        "INSTANCE": 4
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1808",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1776",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1818",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1776",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "B03",
+      "id": "53:1825",
+      "width": 390,
+      "height": 844,
+      "descendants": 18,
+      "types": {
+        "FRAME": 3,
+        "TEXT": 10,
+        "INSTANCE": 5
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1829",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1776",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1832",
+          "w": 358,
+          "h": 78,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1844",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1833",
+          "w": 358,
+          "h": 78,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1844",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1835",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1776",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "B03S",
+      "id": "53:1844",
+      "width": 390,
+      "height": 844,
+      "descendants": 18,
+      "types": {
+        "FRAME": 3,
+        "TEXT": 10,
+        "INSTANCE": 5
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1848",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1825",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1854",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1863",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1855",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1825",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "B04",
+      "id": "53:1863",
+      "width": 390,
+      "height": 844,
+      "descendants": 23,
+      "types": {
+        "FRAME": 6,
+        "TEXT": 12,
+        "INSTANCE": 5
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1867",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1844",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1870",
+          "w": 358,
+          "h": 78,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1844",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1873",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1776",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1874;47:191",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1874;47:193",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1647",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "I53:1874;47:195",
+          "w": 119,
+          "h": 64,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1776",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "X01",
+      "id": "53:1887",
+      "width": 390,
+      "height": 844,
+      "descendants": 16,
+      "types": {
+        "FRAME": 3,
+        "TEXT": 9,
+        "INSTANCE": 4
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1891",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1548",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1897",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1610",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1898",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1548",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "X02",
+      "id": "53:1904",
+      "width": 390,
+      "height": 844,
+      "descendants": 15,
+      "types": {
+        "FRAME": 3,
+        "TEXT": 8,
+        "INSTANCE": 4
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1908",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1672",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1913",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1732",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1914",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1647",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "X03",
+      "id": "53:1920",
+      "width": 390,
+      "height": 844,
+      "descendants": 15,
+      "types": {
+        "FRAME": 3,
+        "TEXT": 8,
+        "INSTANCE": 4
+      },
+      "fontErrors": [],
+      "overflow": [],
+      "smallTargets": [],
+      "reactions": [
+        {
+          "from": "53:1924",
+          "w": 358,
+          "h": 48,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1776",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1929",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1776",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        },
+        {
+          "from": "53:1930",
+          "w": 358,
+          "h": 56,
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:1180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "startingPoints": [
+    {
+      "nodeId": "53:1180",
+      "name": "01 · Reportar casi accidente"
+    },
+    {
+      "nodeId": "53:1647",
+      "name": "02 · Seguimiento"
+    },
+    {
+      "nodeId": "53:1776",
+      "name": "03 · Mapa"
+    },
+    {
+      "nodeId": "53:1887",
+      "name": "04 · Error de envío"
+    },
+    {
+      "nodeId": "53:1904",
+      "name": "05 · Error de consulta"
+    },
+    {
+      "nodeId": "53:1920",
+      "name": "06 · Error de mapa"
+    }
+  ],
+  "sourcePages": [
+    {
+      "id": "0:1",
+      "name": "Flujo"
+    },
+    {
+      "id": "8:2",
+      "name": "Customer Journey Map"
+    },
+    {
+      "id": "16:2",
+      "name": "Benchmark — Cuadrantes"
+    }
+  ],
+  "screenCount": 35,
+  "componentInstances": 166,
+  "nativeReactions": 128,
+  "graph": {
+    "reachableCount": 35,
+    "missingDestinations": [],
+    "unreachable": [],
+    "deadEnds": []
+  }
+}
