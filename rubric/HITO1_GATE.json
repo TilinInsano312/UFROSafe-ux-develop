@@ -1,0 +1,78 @@
+{
+  "milestone": "hito1",
+  "usage": "Human reviewers must fill each row with observed evidence in Figma/repo/presentation and mark status reviewed. Tooling cannot inspect Figma or attest to course approval.",
+  "checks": {
+    "problem_solution_and_scope": {
+      "criterion": "Problem, proposed solution; one main flow and <=2 secondary flows with excluded functions justified",
+      "status": "pending",
+      "evidence": "",
+      "reviewer_note": ""
+    },
+    "ux_elements_traceability": {
+      "criterion": "Research and artifacts connected to the five UX Elements planes (Strategy, Scope, Structure, Skeleton, Surface)",
+      "status": "pending",
+      "evidence": "",
+      "reviewer_note": ""
+    },
+    "benchmark": {
+      "criterion": "Initial exploration guideline; annotated competitive references; idea map; concise comparison table",
+      "status": "pending",
+      "evidence": "",
+      "reviewer_note": ""
+    },
+    "personas": {
+      "criterion": "Three human-produced personas grounded in collected data",
+      "status": "pending",
+      "evidence": "",
+      "reviewer_note": ""
+    },
+    "value_canvas": {
+      "criterion": "Human-produced Value Proposition Canvas in the course template",
+      "status": "pending",
+      "evidence": "",
+      "reviewer_note": ""
+    },
+    "navigation_flow": {
+      "criterion": "Navigation flow covering every in-scope function",
+      "status": "pending",
+      "evidence": "",
+      "reviewer_note": ""
+    },
+    "customer_journey": {
+      "criterion": "Human-produced Customer Journey Map and linked HD interfaces",
+      "status": "pending",
+      "evidence": "",
+      "reviewer_note": ""
+    },
+    "low_fi_and_evolution": {
+      "criterion": "Digitized human paper low-fi; explained evolution and design reasons",
+      "status": "pending",
+      "evidence": "",
+      "reviewer_note": ""
+    },
+    "hd_interfaces": {
+      "criterion": "All scoped HD UIs, consistent components and community UX good practices",
+      "status": "pending",
+      "evidence": "",
+      "reviewer_note": ""
+    },
+    "ai_log": {
+      "criterion": "All AI assistance declared, prompt-level exact instruction and 3 human decisions per assisted artifact",
+      "status": "pending",
+      "evidence": "",
+      "reviewer_note": ""
+    },
+    "presentation_content": {
+      "criterion": "15-minute Hito 1 presentation: problem, scope, solution, navigable HD, and design evolution",
+      "status": "pending",
+      "evidence": "",
+      "reviewer_note": ""
+    },
+    "presentation_formal_and_repository": {
+      "criterion": "English presentation and documentation; Spanish UI; functioning repo/Figma links; presentation evidence",
+      "status": "pending",
+      "evidence": "",
+      "reviewer_note": ""
+    }
+  }
+}

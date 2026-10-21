@@ -1,0 +1,7 @@
+#!/bin/sh
+# This runs for normal commits and for the logger's isolated commit --only.
+set -eu
+if [ -f "$(dirname "$0")/../tools/harness.py" ]; then
+  cd "$(dirname "$0")/.."
+  python3 tools/harness.py audit --mode working
+fi

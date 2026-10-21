@@ -1,0 +1,11 @@
+# Local/generated artefacts (never overwrite source log entries)
+.generated/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+*.swp
+*.swo
+.env
+.env.*
+!*.example

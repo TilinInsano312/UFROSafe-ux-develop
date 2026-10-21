@@ -1,0 +1,130 @@
+project: UFROSafe
+course: UXD/HCI 2026
+stage: Sequential Hito 1 -> Hito 2 (see active_milestone)
+active_milestone: hito1
+transition_policy: require_hito1_human_checkpoint
+artifact_focus: High-definition mobile UX/UI in Figma
+repository_language: English
+interface_language: Spanish
+
+source_priority:
+  - course_rubric_and_ai_policy
+  - human_created_project_artifacts
+  - project_context_document
+  - external_visual_references
+
+ai_policy:
+  hito1_allowed:
+    - high_definition_interface_iteration
+  hito1_forbidden:
+    - ux_research_generation
+    - persona_generation_or_rewriting
+    - value_canvas_generation_or_rewriting
+    - customer_journey_generation_or_rewriting
+    - navigation_flow_generation_or_rewriting
+    - low_fidelity_generation_or_rewriting
+  log_every_prompt_that_changes_or_generates_hd_ux: true
+  minimum_human_decisions_per_assisted_artifact: 3
+
+scope:
+  primary_flow:
+    id: A
+    name: Reportar casi accidente
+  secondary_flows:
+    - id: C
+      name: Seguimiento
+    - id: B
+      name: Mapa de riesgos
+  max_secondary_flows: 2
+  out_of_scope_for_hito1_expansion:
+    - Cuenta
+    - Información
+    - emergency_service_replacement
+    - disciplinary_or_blame_assignment
+
+design_governance:
+  mandatory_constraints: design/DESIGN_CONSTRAINTS.md
+  design_system: design/DESIGN_SYSTEM_RULES.md
+  ux_laws: design/UX_LAWS_AND_HEURISTICS.md
+  screen_review: design/SCREEN_ACCEPTANCE_CRITERIA.md
+  visual_references: references/REFERENCE_BOARD.md
+  review_required_for_rules_changes: true
+  prompt_hook_loads_current_constraints_every_turn: true
+  cli_checks_structure_not_figma_pixels: true
+
+figma:
+  required_pages:
+    - 00_References
+    - 01_Source_Context
+    - 02_Design_Principles
+    - 03_Foundations_Components
+    - 04_Main_Flow_Report
+    - 05_Secondary_Tracking
+    - 06_Secondary_Risk_Map
+    - 07_States_Errors_Accessibility
+    - 08_Clickable_Prototype
+    - 09_Rubric_Review
+  mobile_first: true
+  avoid_generic_ui: true
+  components_required: true
+  variables_required: true
+  annotations_required: true
+
+quality_gates:
+  - source_traceability
+  - scope_compliance
+  - non_generic_visual_rationale
+  - ux_laws_and_heuristics
+  - accessibility_baseline
+  - complete_main_flow
+  - components_and_consistency
+  - ai_usage_log_complete
+  - rubric_evidence_ready
+
+collaboration:
+  version_control: git
+  prompt_log_commit: required_before_each_prompt
+  review_commit: required_after_human_decisions
+  log_storage: individual_immutable_ids_in_ai_log/entries
+  log_index: generated_from_files_no_shared_edit
+  automatic_remote_push: true  # Trusted Codex/Claude hooks attempt push on personal branches; manual CLI uses --push.
+  ci_audit: .github/workflows/harness-audit.yml
+  local_hooks: opt_in_per_clone_via_install-hooks
+
+hito2:
+  locked_until: committed_hito1_human_checkpoint
+  reference_baseline: milestones/hito1/checkpoint.json
+  preserved_hito1: true
+  requirements:
+    - corrected_hito1_deliverables_with_feedback
+    - one_ai_feature_justified_from_human_personas_and_cjm
+    - 18_amershi_hai_guidelines_evidence_and_reaudit
+    - at_least_three_ai_error_cases_and_screens
+    - autonomy_contract
+    - classical_heuristic_and_accessibility_evaluation
+    - human_ai_evaluation_plan_or_documented_wizard_of_oz
+    - updated_ai_usage_log
+  presentation:
+    duration_minutes: 12
+    main_english_minutes: 10
+    spanish_elevator_pitch_minutes: 2
+
+
+project_context:
+  entry_point: context/README.md
+  brief: context/PROJECT_BRIEF.md
+  unresolved_decisions: context/OPEN_QUESTIONS.md
+  new_source_intake: context/inbox
+  human_decisions: context/decisions
+  canonical_product_source: sources/product/UFROSafe_Project_Context.md
+
+persistent_learning:
+  enabled: true
+  lesson_entries: learning/entries
+  active_instruction_file: learning/APPROVED_RULES.md
+  activation: independent_human_approval_required
+  instruction_precedence: below_course_rubric_and_human_sources
+  prompt_hook_loads_approved_rules_for_current_milestone: true
+  proposed_lessons_do_not_change_agent_behavior: true
+  git_commit_each_learning_change: true
+  auto_push_learning: optional_with_push_flag

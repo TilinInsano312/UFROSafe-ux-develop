@@ -1,0 +1,21 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3",
+            "timeout": 25,
+            "onFailure": "block",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/tools/prompt_hook.py",
+              "--client",
+              "claude-code"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+UFROSafe UX Harness
+Stage: Hito 1 — HD interface iteration
+Primary flow: A — Reportar casi accidente
+Secondary flows: C — Seguimiento; B — Mapa de riesgos
+AI log entries: 0
+Current status: see current/DESIGN_STATUS.md

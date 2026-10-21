@@ -1,0 +1,7 @@
+# AI Usage Log — automated per prompt
+
+In a trusted, configured repo, both Codex (`.codex/hooks.json`) and Claude Code (`.claude/settings.json`) use `UserPromptSubmit` to call `tools/prompt_hook.py` **automatically**. Every incoming textual prompt event gets an independent `ai_log/entries/AI-*.md` containing the exact text, local author, source, session metadata, milestone and draft review fields. No need to write `prompt.txt` manually for these agents. Attached binary images/files are not serialized into the exact prompt field.
+
+The hook creates a **log-only Git commit** and, on personal branches, attempts a push by default. A commit and a successful push are different: the agent's hook output names the log and tells you if the remote update worked. Secret-pattern detection blocks some unsafe prompts before they are logged, but it is not exhaustive. Do not input sensitive material. All entries require human classification: artifact-assisted HD UI prompts need concrete output and at least three founded accept/correct/reject decisions; genuinely administrative prompts may be classified using `triage-nonartifact`. Hito 1 never authorizes AI to create UX research, personas, Canvas, navigation, CJM or Low-Fi, even if the instruction was recorded.
+
+Read `team/AUTOMATIC_PROMPT_LOGGING.md` for full setup, synchronization and review steps. The manual `python tools/harness.py prompt ...` fallback is for unsupported environments **only**. Do not double-record a hooked turn.
