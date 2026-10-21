@@ -36,6 +36,7 @@ REQUIRED_FILES = [
     'rubric/DEFINITION_OF_DONE.md', 'ai_log/AI_USAGE_LOG.md',
     'templates/AI_PROMPT_ENTRY.md', 'team/GIT_WORKFLOW.md',
     'tools/prompt_hook.py', '.claude/settings.json', '.codex/hooks.json', 'CLAUDE.md',
+    'opencode.json', '.opencode/plugins/ufrosafe-auto-log.js',
     'tools/learning.py', 'tools/design_rules.py', 'learning/README.md', 'learning/APPROVED_RULES.md',
     'context/README.md', 'context/PROJECT_BRIEF.md', 'context/OPEN_QUESTIONS.md',
     'learning/ERROR_CHECKLIST.md', 'context/decisions/TEMPLATE.md',
@@ -497,6 +498,21 @@ def cmd_doctor(_: argparse.Namespace) -> int:
         print(f'{app} project hook config: ' + ('present' if found else 'MISSING/INVALID'))
         if not found:
             issues.append(f'{app} UserPromptSubmit hook configuration')
+    # OpenCode uses a project-local plugin (not UserPromptSubmit). The actual
+    # loaded/trusted status must still be verified by sending a real turn.
+    plugin_file = ROOT / '.opencode/plugins/ufrosafe-auto-log.js'
+    config_file = ROOT / 'opencode.json'
+    try:
+        oc = load_json(config_file)
+        plugin_ok = ('chat.message' in plugin_file.read_text(encoding='utf-8') and
+                     'tools/prompt_hook.py' in plugin_file.read_text(encoding='utf-8') and
+                     'design/DESIGN_CONSTRAINTS.md' in oc.get('instructions', []) and
+                     'learning/APPROVED_RULES.md' in oc.get('instructions', []))
+    except (OSError, ValueError, KeyError, TypeError):
+        plugin_ok = False
+    print('OpenCode project plugin/config: ' + ('present' if plugin_ok else 'MISSING/INVALID'))
+    if not plugin_ok:
+        issues.append('OpenCode plugin/instructions configuration')
     for field in ('user.name', 'user.email'):
         result = git('config', '--get', field, check=False)
         print(f'Git {field}: ' + ('configured' if result.stdout.strip() else 'MISSING'))
@@ -520,7 +536,7 @@ def cmd_doctor(_: argparse.Namespace) -> int:
         issues.extend(rules_issues)
     except (OSError, ValueError) as exc:
         issues.append('Design constraints could not load: ' + str(exc))
-    print('TRUST: must be confirmed INSIDE Codex /hooks and Claude Code project hook settings.')
+    print('TRUST: confirm Codex/Claude hooks and that OpenCode loads the project .opencode/plugins/ plugin.')
     print('VERIFY: send a harmless prompt and check its entry, git commit and remote push.')
     print('PASS' if not issues else 'SETUP INCOMPLETE: ' + ', '.join(issues))
     return 0 if not issues else 1

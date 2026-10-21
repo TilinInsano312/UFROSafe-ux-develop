@@ -1,6 +1,6 @@
 # Team Git Workflow — UFROSafe
 
-Each member clones the Git repo, configures a unique Git identity, creates a `ux/<member>-<scope>` feature branch, and runs `git push -u origin HEAD` once. These prerequisites allow project-scoped Codex and Claude Code `UserPromptSubmit` hooks to **automatically record every submitted textual turn** and commit only its own file in `ai_log/entries/`; the hook also attempts to push the member's feature branch. See `team/AUTOMATIC_PROMPT_LOGGING.md`.
+Each member clones the Git repo, configures a unique Git identity, creates a `ux/<member>-<scope>` feature branch, and runs `git push -u origin HEAD` once. These prerequisites allow project-scoped Codex and Claude Code `UserPromptSubmit` hooks and the OpenCode `chat.message` plugin to **automatically record every submitted textual turn** and commit only its own file in `ai_log/entries/`; the hook also attempts to push the member's feature branch. See `team/AUTOMATIC_PROMPT_LOGGING.md`.
 
 The `git commit` created by the logging hook happens immediately before the model acts, and therefore always starts as a **draft**. Human review later documents resulting Figma changes, UX laws, the three decisions required for each assisted HD artifact, and creates a separate review commit via `review-log`. Keep all Figma changes and other work in separate commits/PRs. Never force-push over collaborators.
 

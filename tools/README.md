@@ -20,7 +20,7 @@ Neither CLI nor hooks can inspect Figma's server-side design or capture prompts 
 
 ## Automated message hooks
 
-`tools/prompt_hook.py` consumes a Codex / Claude Code `UserPromptSubmit` JSON event from **stdin** and emits the supported hook decision/context JSON to stdout. It uses `harness.py` for entry format and milestone state, then saves/commits only the newly captured entry and attempts a feature-branch push. Called automatically by `.codex/hooks.json` or `.claude/settings.json` once trusted. Use manual `harness.py prompt` only as fallback where hooks are unavailable. Read `team/AUTOMATIC_PROMPT_LOGGING.md`.
+`tools/prompt_hook.py` consumes a Codex / Claude Code `UserPromptSubmit` JSON event or normalized OpenCode `chat.message` event from **stdin** and emits the supported hook decision/context JSON to stdout. It uses `harness.py` for entry format and milestone state, then saves/commits only the newly captured entry and attempts a feature-branch push. Called automatically by `.codex/hooks.json`, `.claude/settings.json` or `.opencode/plugins/ufrosafe-auto-log.js` after user setup/trust. Use manual `harness.py prompt` only as fallback where hooks are unavailable. Read `team/AUTOMATIC_PROMPT_LOGGING.md`.
 
 ## Persistent UX learning commands
 
@@ -34,4 +34,4 @@ Neither CLI nor hooks can inspect Figma's server-side design or capture prompts 
 
 `python tools/design_rules.py check` — validates that `design/DESIGN_CONSTRAINTS.md` includes the mandatory actionable sections, links to patterns/laws/references, and is explicitly required by both agent entrypoints and the Figma prompt. `revision` prints a short SHA-256 prefix; `show` prints current rules. All of these are **structural only**, not a Figma accessibility or usability inspection.
 
-Trusted `UserPromptSubmit` hooks read the **full live design constraints content for each turn** and include it in agent context. Every captured prompt stores `Design constraints revision` alongside its approved-learning revision. Changes should be committed/reviewed by the team before designing with them; read the Design Customization Guide in `README.md`. If the rules cannot be loaded, the agent hook blocks rather than silently proceeding without them.
+Trusted Codex/Claude hooks and the OpenCode plugin read the **full live design constraints content for each turn** and include it in agent context. Every captured prompt stores `Design constraints revision` alongside its approved-learning revision. Changes should be committed/reviewed by the team before designing with them; read the Design Customization Guide in `README.md`. If the rules cannot be loaded, the agent hook blocks rather than silently proceeding without them.

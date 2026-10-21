@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Automatic, per-turn prompt capture for Codex and Claude Code.
+"""Automatic, per-turn prompt capture for Codex, Claude Code and OpenCode.
 
-Run only from a trusted project-level UserPromptSubmit hook. Stdlib only.
+Run only from a trusted project-level prompt hook/plugin. Stdlib only.
 Records submitted text (not model thoughts or embedded binary attachments).
 """
 from __future__ import annotations
@@ -156,7 +156,7 @@ def capture(payload: dict, client: str) -> int:
                 fingerprint = hashlib.sha256(f'{client}\x00{session_id}\x00{turn_id}'.encode()).hexdigest()
                 for old in ENTRY_DIR.glob('AI-*.md'):
                     if f'- **Event fingerprint:** {fingerprint}' in old.read_text(encoding='utf-8'):
-                        return response(client, f'Already recorded: {old.stem} (duplicate event ignored).')
+                        return response(client, f'Already recorded: {old.stem} (duplicate event ignored).\nApproved UX lessons ({stage}):\n{rules}{design_context}')
             else:
                 fingerprint = 'not-available'
 
@@ -199,7 +199,7 @@ def capture(payload: dict, client: str) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument('--client', required=True, choices=('codex', 'claude-code'))
+    parser.add_argument('--client', required=True, choices=('codex', 'claude-code', 'opencode'))
     args = parser.parse_args()
     try:
         payload = json.load(sys.stdin)

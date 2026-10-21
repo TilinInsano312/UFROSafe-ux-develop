@@ -1,5 +1,13 @@
 # UFROSafe UX Harness — Version Notes
 
+## v6 — OpenCode collaborative prompt capture
+
+- Added `opencode.json` containing explicit rule/context/reference instructions for OpenCode.
+- Added project-level `.opencode/plugins/ufrosafe-auto-log.js` that intercepts `chat.message` and delegates prompt recording to the common Python logger.
+- OpenCode turns now record original textual content, member, session, active milestone, design/learning revisions, isolated commit and best-effort push; latest approved rules are appended to agent context after logging.
+- Extended `doctor`, repository audit and team documentation for OpenCode. The runtime plugin still requires a smoke test in a trusted OpenCode installation.
+- Kept the academic Hito 1-first gate, Hito 2 hold, human 3-decision review and team-approved learning unchanged.
+
 ## v5 — Team-controlled Figma constraints and rules loading
 
 - Added `design/DESIGN_CONSTRAINTS.md` with mandatory non-generic HD visual, interaction, accessibility, UX-law, prohibited-pattern and review requirements.

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "design/DESIGN_CONSTRAINTS.md",
+    "design/DESIGN_SYSTEM_RULES.md",
+    "design/UX_LAWS_AND_HEURISTICS.md",
+    "design/COPY_GUIDELINES_ES.md",
+    "design/SCREEN_ACCEPTANCE_CRITERIA.md",
+    "references/REFERENCE_BOARD.md",
+    "scope/HITO1_SCOPE.md",
+    "context/PROJECT_BRIEF.md",
+    "learning/APPROVED_RULES.md"
+  ]
+}
