@@ -1,0 +1,17 @@
+{
+  "id": "ERR-20261021T031806Z-4c82518c69",
+  "status": "proposed",
+  "applies_to": "both",
+  "title": "Imported source references were cropped by FILL",
+  "observed_error": "The first 00_References screenshot at frame 55:5 clipped the left and right of UserUX-1 despite preserving the original file.",
+  "root_cause": "Uploaded image frames used default dimensions and FILL; the builder trusted frame dimensions instead of intrinsic image dimensions.",
+  "correction": "Read getImageByHash(imageHash).getSizeAsync for all six originals, resize proportionally to 712 px width, set image scaleMode FIT, and visually verify frame 55:5.",
+  "future_instruction": "When placing human reference artifacts, obtain intrinsic image dimensions, preserve aspect ratio, use FIT and inspect the full original edges before claiming that the artifact is faithfully displayed.",
+  "evidence": "https://www.figma.com/design/bRo8jpToOllqF5iKzCZG5N/UFROSafe?node-id=55-5",
+  "source_log": "AI-20261021T025813Z-2eb665194d6e",
+  "reported_by": "Codex (agent proposal)",
+  "reported_at_utc": "2026-10-21T03:18:06+00:00",
+  "reviewed_by": null,
+  "reviewed_at_utc": null,
+  "review_reason": null
+}
