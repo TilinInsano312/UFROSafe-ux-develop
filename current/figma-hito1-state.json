@@ -2,10 +2,12 @@
   "fileKey": "bRo8jpToOllqF5iKzCZG5N",
   "milestone": "hito1",
   "mascotBackgroundRefinement": {
-    "promptLog": "AI-20261205T213003Z-0bbdf5214ccb",
-    "evidence": "ai_log/entries/AI-20261205T213003Z-0bbdf5214ccb.md",
-    "token": "VariableID:156:2857",
-    "color": "#A4C7E8",
+    "status": "Blue background reverted at the member's request",
+    "promptLog": "AI-20261205T213630Z-3e6a913d1148",
+    "evidence": "ai_log/entries/AI-20261205T213630Z-3e6a913d1148.md",
+    "revertedPromptLog": "AI-20261205T213003Z-0bbdf5214ccb",
+    "token": "VariableID:107:8",
+    "color": "#FDEEE3",
     "backgroundFrames": ["113:406", "113:1971", "115:176", "115:1273"],
     "humanReview": "pending"
   },
