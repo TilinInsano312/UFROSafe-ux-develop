@@ -1,7 +1,18 @@
 {
   "fileKey": "bRo8jpToOllqF5iKzCZG5N",
   "milestone": "hito1",
-  "status": "HD v2 iteration implemented (2026-10-25); human review pending",
+  "status": "HD v2 contrast and spacing refined (2026-12-05); human review pending",
+  "latestRefinement": {
+    "date": "2026-12-05",
+    "taskId": "UX-HITO1-HD-02",
+    "promptLog": "AI-20261205T081156Z-fc942ce775f0",
+    "promptCommit": "86a6ca4",
+    "promptPush": "confirmed",
+    "evidence": "current/HITO1_HD_CONTRAST_SPACING_2026-12-05.json",
+    "frameIdsPreserved": true,
+    "humanReview": "pending",
+    "navigationRevalidation": "Unavailable in current Figma runtime; previous graphAudit remains historical evidence only"
+  },
   "promptLog": "AI-20261021T025813Z-2eb665194d6e",
   "promptCommit": "3e715cc",
   "promptPush": "confirmed",

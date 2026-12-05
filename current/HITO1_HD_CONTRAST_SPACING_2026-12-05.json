@@ -1,0 +1,767 @@
+{
+  "date": "2026-12-05",
+  "milestone": "hito1",
+  "taskId": "UX-HITO1-HD-02",
+  "status": "reported-complete; independent human review pending",
+  "fileKey": "bRo8jpToOllqF5iKzCZG5N",
+  "sessionId": "6ebcf012-a5d9-49fd-9cd0-ab3d11358c36",
+  "promptLog": "AI-20261205T081156Z-fc942ce775f0",
+  "promptCommit": "86a6ca4",
+  "promptPush": "confirmed",
+  "scope": "Refine existing HD v2 contrast, navigation spacing and description input. No research, flow deliverable, Low-Fi, source page or milestone changes.",
+  "sources": [
+    "design/DESIGN_CONSTRAINTS.md",
+    "design/DESIGN_SYSTEM_RULES.md",
+    "design/UX_LAWS_AND_HEURISTICS.md",
+    "design/SCREEN_ACCEPTANCE_CRITERIA.md",
+    "references/REFERENCE_BOARD.md",
+    "context/PROJECT_BRIEF.md",
+    "context/OPEN_QUESTIONS.md",
+    "sources/product/UFROSafe_Project_Context.md",
+    "Human Figma input 5:2 (flow), 5:142 (tracking), 5:82 (optional evidence)",
+    "Reference C-EXT-2026-10-24, Figma card 115:3607"
+  ],
+  "changes": {
+    "secondary": {
+      "componentSet": "110:87",
+      "variants": [
+        "110:39",
+        "110:44",
+        "110:49",
+        "110:59"
+      ],
+      "background": "#EAF2F9",
+      "foreground": "#003B67",
+      "border": "#005092",
+      "borderPx": 2,
+      "focusBorderPx": 3,
+      "pressed": "Blue fill with white foreground",
+      "disabled": "Unchanged",
+      "instanceCount": 12
+    },
+    "navigation": {
+      "componentSet": "110:343",
+      "variants": [
+        "110:289",
+        "110:307",
+        "110:325"
+      ],
+      "heightPx": 80,
+      "paddingPx": 12,
+      "gapPx": 12,
+      "tabHeightPx": 56,
+      "instanceCount": 16
+    },
+    "C03": {
+      "prototype": "53:1732",
+      "canonical": "115:3067",
+      "previousButtonNavGapPx": 8,
+      "currentButtonNavGapPx": 24
+    },
+    "description": {
+      "prototype": [
+        "53:1479",
+        "53:1502"
+      ],
+      "canonical": [
+        "115:919",
+        "115:976"
+      ],
+      "previousFieldHeightPx": 56,
+      "currentFieldHeightPx": 120,
+      "outerInstanceHeightPx": 148,
+      "innerSizing": "FILL",
+      "optionalCopy": "Preserved"
+    },
+    "pastelBadges": {
+      "instanceCount": 132,
+      "strokePx": 1.5,
+      "colors": "Existing semantic dark blue, green, red and amber; pastel fills and glyphs preserved",
+      "components": [
+        "110:98",
+        "110:120",
+        "110:131",
+        "110:345",
+        "110:271"
+      ],
+      "note": "Existing functional glyph pairs already passed 3:1. Stronger container boundaries address visual separation; decorative mascot excluded from functional icon contrast assessment."
+    }
+  },
+  "uxRationale": [
+    {
+      "principle": "Visual hierarchy and recognizable affordance",
+      "effect": "Secondary actions use a visible blue outline and pale blue fill; primary action stays solid blue."
+    },
+    {
+      "principle": "Gestalt proximity",
+      "effect": "24 px separates C03 page action from global navigation; 12 px separates navigation targets."
+    },
+    {
+      "principle": "Fitts target sizing",
+      "effect": "Navbar tabs remain 56 px high despite added spacing."
+    },
+    {
+      "principle": "Match input affordance to task",
+      "effect": "120 px description area visibly supports more than one line while photo and description remain optional."
+    }
+  ],
+  "validation": {
+    "visualScreens": [
+      "53:1180",
+      "53:1732",
+      "53:1502",
+      "53:1398"
+    ],
+    "visualResult": "Inspected tool screenshots after edits; corrected black variable fallback and ignored nested height override before final passing screenshots.",
+    "structuralScreens": 70,
+    "secondaryTextContrast": 10.19371707268288,
+    "minFunctionalIconPairContrast": 5.122389834758648,
+    "contentOverflowDetected": 0,
+    "fonts": [
+      "Montserrat"
+    ],
+    "navigation": "NOT REVALIDATED: runtime exposes neither the documented getInteractionsAsync method on INSTANCE nor the older reactions property. No interaction write operation was made. Existing frame IDs retained. Prior graph audit dated 2026-10-25 is historical only; human click-through remains required.",
+    "accessibility": "Color-pair and geometry checks only; not a full WCAG certification or user test.",
+    "humanReview": false
+  },
+  "pendingHumanDecisions": [
+    {
+      "proposal": "Accept/modify/reject the secondary blue outline/fill and stronger pastel badge outlines.",
+      "reason": "Confirm hierarchy and visual balance on the actual screens."
+    },
+    {
+      "proposal": "Accept/modify/reject 12 px navbar spacing and 24 px C03 separation.",
+      "reason": "Confirm comfortable navigation on a phone and click through the existing links."
+    },
+    {
+      "proposal": "Accept/modify/reject the 120 px optional description area.",
+      "reason": "Confirm readable long-description state and sufficient space for photo choices."
+    }
+  ],
+  "audits": {
+    "45:10": {
+      "page": "45:10",
+      "screenCount": 35,
+      "secondary": [
+        {
+          "screen": "E00",
+          "id": "113:560",
+          "background": "#eaf2f9",
+          "text": "#003b67",
+          "textContrast": 10.19371707268288,
+          "borderWeight": 2
+        },
+        {
+          "screen": "A03E",
+          "id": "113:906",
+          "background": "#eaf2f9",
+          "text": "#003b67",
+          "textContrast": 10.19371707268288,
+          "borderWeight": 2
+        },
+        {
+          "screen": "C01E",
+          "id": "113:2211",
+          "background": "#eaf2f9",
+          "text": "#003b67",
+          "textContrast": 10.19371707268288,
+          "borderWeight": 2
+        },
+        {
+          "screen": "C03",
+          "id": "113:2338",
+          "background": "#eaf2f9",
+          "text": "#003b67",
+          "textContrast": 10.19371707268288,
+          "borderWeight": 2
+        },
+        {
+          "screen": "B02",
+          "id": "113:2512",
+          "background": "#eaf2f9",
+          "text": "#003b67",
+          "textContrast": 10.19371707268288,
+          "borderWeight": 2
+        },
+        {
+          "screen": "B04",
+          "id": "113:2751",
+          "background": "#eaf2f9",
+          "text": "#003b67",
+          "textContrast": 10.19371707268288,
+          "borderWeight": 2
+        }
+      ],
+      "nav": [
+        {
+          "screen": "H00",
+          "id": "113:453",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": null
+        },
+        {
+          "screen": "C01",
+          "id": "113:2119",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": null
+        },
+        {
+          "screen": "C01F",
+          "id": "113:2178",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": null
+        },
+        {
+          "screen": "C01E",
+          "id": "113:2237",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": null
+        },
+        {
+          "screen": "C02",
+          "id": "113:2278",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": null
+        },
+        {
+          "screen": "C03",
+          "id": "113:2345",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": 24
+        },
+        {
+          "screen": "B01",
+          "id": "113:2447",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": null
+        },
+        {
+          "screen": "B04",
+          "id": "113:2759",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": null
+        }
+      ],
+      "description": [
+        {
+          "screen": "A05",
+          "id": "113:1603",
+          "field": "I113:1603;110:146",
+          "height": 120
+        },
+        {
+          "screen": "A05T",
+          "id": "113:1667",
+          "field": "I113:1667;110:154",
+          "height": 120
+        }
+      ],
+      "overflows": [],
+      "fontFamilies": [
+        "Montserrat"
+      ],
+      "contrastPairs": {
+        "#005092/#ffffff": {
+          "ratio": 8.195029198445843,
+          "count": 51
+        },
+        "#ffffff/#c2410c": {
+          "ratio": 5.178415473633866,
+          "count": 33
+        },
+        "#b42318/#fdecec": {
+          "ratio": 5.755926049014455,
+          "count": 29
+        },
+        "#4d626c/#ffffff": {
+          "ratio": 6.404057370654897,
+          "count": 36
+        },
+        "#ffffff/#1b2430": {
+          "ratio": 15.652567525381084,
+          "count": 41
+        },
+        "#172b35/#ffffff": {
+          "ratio": 14.650575775176128,
+          "count": 58
+        },
+        "#9a4d00/#fff4e5": {
+          "ratio": 5.624621473607848,
+          "count": 7
+        },
+        "#276749/#e8f4ec": {
+          "ratio": 5.951071160814545,
+          "count": 8
+        },
+        "#003b67/#eaf2f9": {
+          "ratio": 10.19371707268288,
+          "count": 17
+        },
+        "#172b35/#ece5db": {
+          "ratio": 11.718502205805361,
+          "count": 176
+        },
+        "#f6f2ec/#005092": {
+          "ratio": 7.3484609181420035,
+          "count": 18
+        },
+        "#005092/#eaf2f9": {
+          "ratio": 7.2456733420597965,
+          "count": 3
+        },
+        "#ffffff/#005092": {
+          "ratio": 8.195029198445843,
+          "count": 35
+        },
+        "#006d77/#e8f6f7": {
+          "ratio": 5.488546410000248,
+          "count": 6
+        },
+        "#005092/#f6f2ec": {
+          "ratio": 7.3484609181420035,
+          "count": 2
+        },
+        "#b42318/#ffffff": {
+          "ratio": 6.574288352400585,
+          "count": 2
+        },
+        "#4d626c/#ece5db": {
+          "ratio": 5.122389834758648,
+          "count": 2
+        }
+      },
+      "decorativeExcluded": 22
+    },
+    "45:6": {
+      "page": "45:6",
+      "screenCount": 21,
+      "secondary": [
+        {
+          "screen": "E00",
+          "id": "115:305",
+          "background": "#eaf2f9",
+          "text": "#003b67",
+          "textContrast": 10.19371707268288,
+          "borderWeight": 2
+        },
+        {
+          "screen": "A03E",
+          "id": "115:632",
+          "background": "#eaf2f9",
+          "text": "#003b67",
+          "textContrast": 10.19371707268288,
+          "borderWeight": 2
+        }
+      ],
+      "nav": [
+        {
+          "screen": "H00",
+          "id": "115:186",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": null
+        }
+      ],
+      "description": [
+        {
+          "screen": "A05",
+          "id": "115:925",
+          "field": "I115:925;110:146",
+          "height": 120
+        },
+        {
+          "screen": "A05T",
+          "id": "115:982",
+          "field": "I115:982;110:154",
+          "height": 120
+        }
+      ],
+      "overflows": [],
+      "fontFamilies": [
+        "Montserrat"
+      ],
+      "contrastPairs": {
+        "#005092/#ffffff": {
+          "ratio": 8.195029198445843,
+          "count": 37
+        },
+        "#ffffff/#c2410c": {
+          "ratio": 5.178415473633866,
+          "count": 4
+        },
+        "#b42318/#fdecec": {
+          "ratio": 5.755926049014455,
+          "count": 8
+        },
+        "#4d626c/#ffffff": {
+          "ratio": 6.404057370654897,
+          "count": 24
+        },
+        "#ffffff/#1b2430": {
+          "ratio": 15.652567525381084,
+          "count": 6
+        },
+        "#172b35/#ffffff": {
+          "ratio": 14.650575775176128,
+          "count": 29
+        },
+        "#9a4d00/#fff4e5": {
+          "ratio": 5.624621473607848,
+          "count": 7
+        },
+        "#276749/#e8f4ec": {
+          "ratio": 5.951071160814545,
+          "count": 6
+        },
+        "#003b67/#eaf2f9": {
+          "ratio": 10.19371707268288,
+          "count": 8
+        },
+        "#172b35/#ece5db": {
+          "ratio": 11.718502205805361,
+          "count": 112
+        },
+        "#f6f2ec/#005092": {
+          "ratio": 7.3484609181420035,
+          "count": 18
+        },
+        "#005092/#eaf2f9": {
+          "ratio": 7.2456733420597965,
+          "count": 3
+        },
+        "#ffffff/#005092": {
+          "ratio": 8.195029198445843,
+          "count": 11
+        },
+        "#006d77/#e8f6f7": {
+          "ratio": 5.488546410000248,
+          "count": 3
+        },
+        "#005092/#f6f2ec": {
+          "ratio": 7.3484609181420035,
+          "count": 2
+        }
+      },
+      "decorativeExcluded": 22
+    },
+    "45:7": {
+      "page": "45:7",
+      "screenCount": 6,
+      "secondary": [
+        {
+          "screen": "C01E",
+          "id": "115:2980",
+          "background": "#eaf2f9",
+          "text": "#003b67",
+          "textContrast": 10.19371707268288,
+          "borderWeight": 2
+        },
+        {
+          "screen": "C03",
+          "id": "115:3087",
+          "background": "#eaf2f9",
+          "text": "#003b67",
+          "textContrast": 10.19371707268288,
+          "borderWeight": 2
+        }
+      ],
+      "nav": [
+        {
+          "screen": "C01",
+          "id": "115:2876",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": null
+        },
+        {
+          "screen": "C01F",
+          "id": "115:2930",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": null
+        },
+        {
+          "screen": "C01E",
+          "id": "115:2984",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": null
+        },
+        {
+          "screen": "C02",
+          "id": "115:3033",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": null
+        },
+        {
+          "screen": "C03",
+          "id": "115:3088",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": 24
+        }
+      ],
+      "description": [],
+      "overflows": [],
+      "fontFamilies": [
+        "Montserrat"
+      ],
+      "contrastPairs": {
+        "#4d626c/#ffffff": {
+          "ratio": 6.404057370654897,
+          "count": 6
+        },
+        "#ffffff/#005092": {
+          "ratio": 8.195029198445843,
+          "count": 6
+        },
+        "#172b35/#ece5db": {
+          "ratio": 11.718502205805361,
+          "count": 25
+        },
+        "#ffffff/#1b2430": {
+          "ratio": 15.652567525381084,
+          "count": 25
+        },
+        "#ffffff/#c2410c": {
+          "ratio": 5.178415473633866,
+          "count": 15
+        },
+        "#172b35/#ffffff": {
+          "ratio": 14.650575775176128,
+          "count": 5
+        },
+        "#b42318/#ffffff": {
+          "ratio": 6.574288352400585,
+          "count": 2
+        },
+        "#003b67/#eaf2f9": {
+          "ratio": 10.19371707268288,
+          "count": 4
+        },
+        "#276749/#e8f4ec": {
+          "ratio": 5.951071160814545,
+          "count": 2
+        },
+        "#4d626c/#ece5db": {
+          "ratio": 5.122389834758648,
+          "count": 2
+        },
+        "#006d77/#e8f6f7": {
+          "ratio": 5.488546410000248,
+          "count": 3
+        }
+      },
+      "decorativeExcluded": 0
+    },
+    "45:8": {
+      "page": "45:8",
+      "screenCount": 5,
+      "secondary": [
+        {
+          "screen": "B02",
+          "id": "115:3252",
+          "background": "#eaf2f9",
+          "text": "#003b67",
+          "textContrast": 10.19371707268288,
+          "borderWeight": 2
+        },
+        {
+          "screen": "B04",
+          "id": "115:3467",
+          "background": "#eaf2f9",
+          "text": "#003b67",
+          "textContrast": 10.19371707268288,
+          "borderWeight": 2
+        }
+      ],
+      "nav": [
+        {
+          "screen": "B01",
+          "id": "115:3176",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": null
+        },
+        {
+          "screen": "B04",
+          "id": "115:3469",
+          "height": 80,
+          "gap": 12,
+          "padding": 12,
+          "tabHeights": [
+            56,
+            56,
+            56
+          ],
+          "previousGap": null
+        }
+      ],
+      "description": [],
+      "overflows": [],
+      "fontFamilies": [
+        "Montserrat"
+      ],
+      "contrastPairs": {
+        "#172b35/#ffffff": {
+          "ratio": 14.650575775176128,
+          "count": 21
+        },
+        "#ffffff/#c2410c": {
+          "ratio": 5.178415473633866,
+          "count": 14
+        },
+        "#172b35/#ece5db": {
+          "ratio": 11.718502205805361,
+          "count": 39
+        },
+        "#ffffff/#1b2430": {
+          "ratio": 15.652567525381084,
+          "count": 10
+        },
+        "#003b67/#eaf2f9": {
+          "ratio": 10.19371707268288,
+          "count": 5
+        },
+        "#005092/#ffffff": {
+          "ratio": 8.195029198445843,
+          "count": 14
+        },
+        "#ffffff/#005092": {
+          "ratio": 8.195029198445843,
+          "count": 6
+        },
+        "#4d626c/#ffffff": {
+          "ratio": 6.404057370654897,
+          "count": 6
+        }
+      },
+      "decorativeExcluded": 0
+    },
+    "45:9": {
+      "page": "45:9",
+      "screenCount": 3,
+      "secondary": [],
+      "nav": [],
+      "description": [],
+      "overflows": [],
+      "fontFamilies": [
+        "Montserrat"
+      ],
+      "contrastPairs": {
+        "#172b35/#ffffff": {
+          "ratio": 14.650575775176128,
+          "count": 3
+        },
+        "#b42318/#fdecec": {
+          "ratio": 5.755926049014455,
+          "count": 21
+        },
+        "#ffffff/#005092": {
+          "ratio": 8.195029198445843,
+          "count": 12
+        }
+      },
+      "decorativeExcluded": 0
+    }
+  }
+}
