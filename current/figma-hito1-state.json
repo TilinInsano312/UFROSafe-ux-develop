@@ -1,6 +1,14 @@
 {
   "fileKey": "bRo8jpToOllqF5iKzCZG5N",
   "milestone": "hito1",
+  "mascotBackgroundRefinement": {
+    "promptLog": "AI-20261205T213003Z-0bbdf5214ccb",
+    "evidence": "ai_log/entries/AI-20261205T213003Z-0bbdf5214ccb.md",
+    "token": "VariableID:156:2857",
+    "color": "#A4C7E8",
+    "backgroundFrames": ["113:406", "113:1971", "115:176", "115:1273"],
+    "humanReview": "pending"
+  },
   "status": "HD v2 contrast and spacing plus location and back control refinements implemented (2026-12-05); human review pending",
   "locationAndBackRefinement": {
     "taskId": "UX-HITO1-HD-02",
