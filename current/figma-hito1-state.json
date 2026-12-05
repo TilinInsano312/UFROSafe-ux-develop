@@ -1,7 +1,19 @@
 {
   "fileKey": "bRo8jpToOllqF5iKzCZG5N",
   "milestone": "hito1",
-  "status": "HD v2 contrast and spacing refined (2026-12-05); human review pending",
+  "status": "HD v2 contrast and spacing plus location and back control refinements implemented (2026-12-05); human review pending",
+  "locationAndBackRefinement": {
+    "taskId": "UX-HITO1-HD-02",
+    "promptLog": "AI-20261205T212159Z-8aaf871acc8c",
+    "promptCommit": "cda811d",
+    "promptPush": "confirmed",
+    "evidence": "ai_log/entries/AI-20261205T212159Z-8aaf871acc8c.md",
+    "secondaryVariant": "110:39",
+    "sharedAppBarBackControl": "110:92",
+    "footerInstancesChanged": 16,
+    "visibleBackInstancesVerified": 56,
+    "humanReview": "pending"
+  },
   "latestRefinement": {
     "date": "2026-12-05",
     "taskId": "UX-HITO1-HD-02",
