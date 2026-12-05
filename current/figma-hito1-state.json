@@ -1,6 +1,16 @@
 {
   "fileKey": "bRo8jpToOllqF5iKzCZG5N",
   "milestone": "hito1",
+  "mascotArtworkReplacement": {
+    "promptLog": "AI-20261205T221618Z-6af8c4f13068",
+    "evidence": "ai_log/entries/AI-20261205T221618Z-6af8c4f13068.md",
+    "sourceArtwork": "159:2336",
+    "component": "107:198",
+    "activeArtwork": "160:2875",
+    "hiddenPreviousArtwork": "107:186",
+    "verifiedInstances": ["113:407", "113:1972", "115:177", "115:1274"],
+    "humanReview": "pending"
+  },
   "mascotBackgroundRefinement": {
     "status": "Blue background reverted at the member's request",
     "promptLog": "AI-20261205T213630Z-3e6a913d1148",
