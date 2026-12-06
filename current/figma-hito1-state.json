@@ -1,6 +1,14 @@
 {
   "fileKey": "bRo8jpToOllqF5iKzCZG5N",
   "milestone": "hito1",
+  "privacyAndFilterContrastRefinement": {
+    "promptLog": "AI-20261206T180117Z-eb57e5ba2365",
+    "evidence": "ai_log/entries/AI-20261206T180117Z-eb57e5ba2365.md",
+    "secondaryVariant": "110:39",
+    "secondaryButtonInstances": ["113:677", "113:735", "113:2708", "115:417", "115:473", "115:3381"],
+    "selectedBadgeInstances": ["I113:2622;110:109", "I113:2653;110:109", "I115:3373;110:109", "I115:3376;110:109"],
+    "humanReview": "pending"
+  },
   "mascotArtworkReplacement": {
     "promptLog": "AI-20261205T221618Z-6af8c4f13068",
     "evidence": "ai_log/entries/AI-20261205T221618Z-6af8c4f13068.md",
