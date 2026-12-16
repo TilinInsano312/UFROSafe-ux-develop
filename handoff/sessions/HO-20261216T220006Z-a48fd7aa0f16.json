@@ -1,0 +1,20 @@
+{
+  "id": "HO-20261216T220006Z-a48fd7aa0f16",
+  "recorded_at_utc": "2026-12-16T22:00:06+00:00",
+  "milestone": "hito1",
+  "task_id": "UX-HD-TRACKING-STATUS",
+  "title": "Report status tracking section and UFRO extension",
+  "state": "reported-complete",
+  "summary": "Built StatusHeader (6 states) and StatusStep (Done/Current/Pending) components plus Icon/wrench on page 03; rebuilt C03 as status screen (Recibido) and added C03.0 Enviando, C03.2 En revision por Prevencion, C03.3 Accion asignada, C03.4 Resuelto, C03.5 Revisado sin reparacion (AI-proposed extra) on pages 05 and 08; C02 Mis reportes lists one example report per state linking to each screen in the prototype; E00 on pages 04 and 08 adds 'Prevencion UFRO - 6999'. WCAG checks: all new text pairs >= 5.1:1, pending ring raised from 2.86 to 5.74. No overlaps, no missing links. Vocabulary and extension recorded in context/inbox for validation.",
+  "author": "TomasJaures",
+  "agent": "claude-code",
+  "session_id": "",
+  "evidence": "",
+  "figma_url": "https://www.figma.com/design/bRo8jpToOllqF5iKzCZG5N/UFROSafe",
+  "ai_log_id": "AI-20261216T215339Z-3c26d0636db7",
+  "next_action": "Team validates status vocabulary, extra state and full dialable number for extension 6999 (context/inbox note), then reviews C03.x frames",
+  "blocker": "",
+  "decision": "",
+  "source_git_sha": "c2f52b247bedf47f68880898169ec3ad2a74b98d",
+  "verification": "requires-independent-human-review"
+}
