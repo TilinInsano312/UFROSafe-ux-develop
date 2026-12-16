@@ -1,0 +1,17 @@
+{
+  "id": "ERR-20261216T210323Z-be7b970392",
+  "status": "proposed",
+  "applies_to": "both",
+  "title": "Prototype happy paths must not route to failure states",
+  "observed_error": "In 08_Clickable_Prototype, 'Usar mi ubicacion' led to A03D (location unavailable), photo options led to A05P (photo failed), and map filter 'Aplicar filtros' always led to B04 (no results); several Volver links were hardcoded to one origin.",
+  "root_cause": "Error/recovery states were wired as the only destination of the primary action instead of as alternative entry points, and back buttons used fixed destinations instead of history.",
+  "correction": "Added success states A03W, A05F, B01F, B03SG, B03SO; rewired primary actions to success states; moved failure states to dedicated flow starting points 08/09; switched multi-origin Volver links to BACK; added returnToReview conditional so Editar returns to A06.",
+  "future_instruction": "In clickable prototypes, wire each primary action to its success state; expose error/recovery states through separate flow starting points or explicit failure triggers, and use Back (history) for screens reachable from more than one origin.",
+  "evidence": "https://www.figma.com/design/bRo8jpToOllqF5iKzCZG5N/UFROSafe (page 08_Clickable_Prototype; handoff UX-HD-PROTO-AUDIT)",
+  "source_log": "AI-20261216T205756Z-92a0776ab760",
+  "reported_by": "TomasJaures",
+  "reported_at_utc": "2026-12-16T21:03:23+00:00",
+  "reviewed_by": null,
+  "reviewed_at_utc": null,
+  "review_reason": null
+}
