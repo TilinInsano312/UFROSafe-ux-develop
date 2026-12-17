@@ -91,6 +91,47 @@
 - A human plays the prototype in presentation mode.
 - Record a handoff. Propose a lesson for T1/B4 with `tools/learning.py report` ("new components must use existing text styles and type scale"); a different human approves it.
 
+## 5. Execution record (AI-20261216T234019Z-c144c8c6626d)
+
+The team member's decisions, given in the prompt:
+
+- **D1:** apply the proposed nav-visibility rule.
+- **D2:** not addressed, so the HD tab order is kept.
+- **D3:** icons are fine, so no icon was changed.
+- **D4:** remove redundant information from button labels when the screen title or visible UI already says it.
+- **D5:** state names must match. The emergency question follows `COPY_GUIDELINES_ES.md`. The extra state is named «No reparado» with «Tu caso no fue reparado por diversos motivos.», taken from the teammate's manual edit on page 08 and chosen explicitly by the team member.
+
+Applied in Figma:
+
+- **Components (page 03):**
+  - `IconButton` is now a variant set `Tone=Plain|Tinted` (345:5402). All 110 instances were mapped by their former fill.
+  - `CodeBlock` is now a set `Size=Default|Compact` with `Mostrar copiar` (345:5551). It replaces the ad-hoc C03.x code row.
+  - `StatusHeader` and `StatusStep` use `UFROSafe/*` text styles (0 unstyled texts remain). The step connector now stretches.
+  - New `UFROSafe v2/Footer` set with variants Navegación, Acción + navegación, 1 acción and 2 acciones (345:5712), in frame «Componentes v4 · Footer».
+- **Screens (pages 04–08):**
+  - Every `Acciones` frame was replaced by a Footer instance.
+  - The nav was added to B02, C04, X02 and X03.
+  - Buttons that duplicated visible navigation were removed: B02 «Volver al mapa», C04 «Volver al inicio», X02 «Volver», X03 «Volver al inicio».
+  - Labels shortened: Continuar con mi identidad→Continuar, Confirmar lugar→Confirmar, Cambiar lugar→Cambiar, Enviar reporte→Enviar, Corregir código→Corregir, Aplicar filtros→Aplicar.
+  - C02 rows show the full state names.
+  - The C01 tiles read «Reportes hechos con tu identidad».
+  - H00 and A00 use «¿Hay una emergencia o alguien lesionado?». The H00 tile detail is now «Busca ayuda ahora».
+  - The B04 heading uses Title 24.
+- **Prototype (page 08):**
+  - Reactions were copied onto the new footer buttons and tabs.
+  - The new navs link Inicio→H00, Seguimiento→C01 and Mapa→B01.
+  - Link map: 193 navigations, 0 missing destinations.
+- **Checks:**
+  - 0 unstyled and 0 off-scale texts in HD frames.
+  - All HD content fits; the tightest is C03.2 on page 05 with 8 px of slack.
+  - One overlap from the previous turn was fixed (E00 rationale over A03S).
+  - Screenshots reviewed: H00, A00, A03S, A08, C02, C03.2, C03.5, C04, B02, X02, X03, and the new component sets.
+  - **Not done:** presentation-mode playthrough.
+- **Still open:**
+  - T6 (past-tense Done-step text) is unchanged.
+  - On page 08 the teammate blanked the «Siguiente» lines of the C03.x headers; page 05 still shows them.
+  - Lo FI is untouched.
+
 ### Out of scope
 
 - The **Lo FI** page is the team's Low-Fi artifact. AI must not modify it during Hito 1. N1 is reported for the team's awareness only.
