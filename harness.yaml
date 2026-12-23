@@ -1,7 +1,7 @@
 project: UFROSafe
 course: UXD/HCI 2026
 stage: Sequential Hito 1 -> Hito 2 (see active_milestone)
-active_milestone: hito1
+active_milestone: hito2
 transition_policy: manual_activate_no_checkpoint
 artifact_focus: High-definition mobile UX/UI in Figma
 repository_language: English
