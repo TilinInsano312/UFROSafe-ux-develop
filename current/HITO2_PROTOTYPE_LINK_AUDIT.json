@@ -1,0 +1,4217 @@
+{
+  "prompt": "AI-20261223T040020Z-9998133ea8f1",
+  "scope": "08_Clickable_Prototype, 390 × 844 HD frames, including the simulated lock screen",
+  "method": "Read visible layer tree including nested instances. Check ON_CLICK receiver bounds and destinations recursively through conditions. No presentation playthrough.",
+  "frames": 49,
+  "interactions": 304,
+  "clickReceivers": 302,
+  "minimumTargetPx": 44,
+  "sub44ClickReceivers": 0,
+  "missingDestinations": [],
+  "reachability": "49/49 from H00 in structural graph, conditional branches included. Runtime satisfiability untested.",
+  "unreadableActions": "Six unsupported actions in Descripción breve on A05 and A05F. Preserve existing actions. Verify in presentation mode, especially A05F with no readable destination.",
+  "screens": [
+    {
+      "id": "53:1180",
+      "name": "H00 · Inicio",
+      "controls": [
+        {
+          "id": "113:425",
+          "name": "Acción principal / Reportar un riesgo",
+          "width": 358,
+          "height": 180,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1215"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:438",
+          "name": "¿Alguien herido o en peligro?",
+          "width": 358,
+          "height": 102,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1232"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "367:2495",
+          "name": "Tu último reporte",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "318:5512"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6605;345:5653;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6605;345:5653;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1920"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1215",
+      "name": "A00 · Primero, tu seguridad",
+      "controls": [
+        {
+          "id": "I113:471;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:484",
+          "name": "No, nadie está en peligro",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1248"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:497",
+          "name": "Sí, necesito ayuda",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1232"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5502;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5502;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5502;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1232",
+      "name": "E00 · Busca ayuda ahora",
+      "controls": [
+        {
+          "id": "I113:509;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "I370:2536;345:5653;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I370:2536;345:5653;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I370:2536;345:5653;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1248",
+      "name": "A01 · Elige cómo reportar",
+      "controls": [
+        {
+          "id": "I113:569;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1215"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:585",
+          "name": "Sin identificarme",
+          "width": 358,
+          "height": 120,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1269"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:600",
+          "name": "Con mi identidad",
+          "width": 358,
+          "height": 100,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1291"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5545;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5545;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5545;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1269",
+      "name": "A02 · Reportarás sin identificarte",
+      "controls": [
+        {
+          "id": "I113:621;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1248"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6638;345:5702",
+          "name": "Acción / Continuar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1548",
+            "53:1312"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6638;345:5707",
+          "name": "Acción / Cambiar opción",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1248"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5577;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5577;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5577;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1291",
+      "name": "A02I · Reportarás con tu identidad",
+      "controls": [
+        {
+          "id": "I113:684;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1248"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6655;345:5702",
+          "name": "Acción / Continuar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1548",
+            "53:1312"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6655;345:5707",
+          "name": "Acción / Mejor sin identificarme",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1269"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5609;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5609;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5609;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1312",
+      "name": "A03 · ¿Dónde ocurrió?",
+      "controls": [
+        {
+          "id": "I113:740;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "113:756",
+          "name": "Usar mi ubicación",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1335"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:773",
+          "name": "O escribe el lugar",
+          "width": 358,
+          "height": 84,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1358"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6672;345:5696",
+          "name": "Acción / Continuar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1379"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5641;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5641;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5641;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1335",
+      "name": "A03S · Confirma el lugar",
+      "controls": [
+        {
+          "id": "I113:793;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1312"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:809",
+          "name": "Lugar",
+          "width": 358,
+          "height": 84,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1312"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6681;345:5702",
+          "name": "Acción / Confirmar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1548",
+            "53:1398"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6681;345:5707",
+          "name": "Acción / Cambiar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1312"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5673;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5673;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5673;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1358",
+      "name": "A03D · Escribe el lugar",
+      "controls": [
+        {
+          "id": "I113:834;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1312"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:861",
+          "name": "Lugar o referencia",
+          "width": 358,
+          "height": 84,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "309:4181"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6697;345:5696",
+          "name": "Acción / Volver",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1312"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5705;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5705;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5705;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1379",
+      "name": "A03E · Falta indicar el lugar",
+      "controls": [
+        {
+          "id": "I113:877;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1312"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:893",
+          "name": "Lugar o referencia",
+          "width": 358,
+          "height": 112,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "309:4181"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6710;345:5696",
+          "name": "Acción / Usar mi ubicación",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1335"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5737;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5737;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5737;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1398",
+      "name": "A04 · ¿Qué pudo pasar?",
+      "controls": [
+        {
+          "id": "I113:917;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "113:933",
+          "name": "Caída o resbalón",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1421"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:948",
+          "name": "Golpe o choque",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1441"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:967",
+          "name": "Otra situación",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1460"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5769;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5769;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5769;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1421",
+      "name": "A04S · Caída o resbalón",
+      "controls": [
+        {
+          "id": "I113:981;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1398"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:1015",
+          "name": "Golpe o choque",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1441"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:1034",
+          "name": "Otra situación",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1460"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6727;345:5696",
+          "name": "Acción / Continuar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1548",
+            "53:1479"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5801;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5801;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5801;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1441",
+      "name": "A04G · Golpe o choque",
+      "controls": [
+        {
+          "id": "I113:1056;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1398"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:1072",
+          "name": "Caída o resbalón",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1421"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:1106",
+          "name": "Otra situación",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1460"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6736;345:5696",
+          "name": "Acción / Continuar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1548",
+            "53:1479"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5833;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5833;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5833;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1460",
+      "name": "A04O · Otra situación",
+      "controls": [
+        {
+          "id": "I113:1128;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1398"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:1144",
+          "name": "Caída o resbalón",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1421"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:1159",
+          "name": "Golpe o choque",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1441"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6745;345:5696",
+          "name": "Acción / Continuar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1548",
+            "53:1479"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5865;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5865;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5865;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1479",
+      "name": "A05 · ¿Quieres agregar algo?",
+      "controls": [
+        {
+          "id": "I113:1585;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "113:1603",
+          "name": "Descripción breve",
+          "width": 358,
+          "height": 148,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1502"
+          ],
+          "unsupported": 3
+        },
+        {
+          "id": "113:1614",
+          "name": "Tomar foto",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "395:3228"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:1627",
+          "name": "Elegir de la galería",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1525"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6754;345:5696",
+          "name": "Acción / Revisar reporte",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1548"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5897;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5897;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5897;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1502",
+      "name": "A05T · Descripción agregada",
+      "controls": [
+        {
+          "id": "I113:1649;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "113:1677",
+          "name": "Acción / Quitar descripción",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1479"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:1685",
+          "name": "Tomar foto",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "395:3228"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:1698",
+          "name": "Elegir de la galería",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "309:4242"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6763;345:5696",
+          "name": "Acción / Revisar reporte",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1579"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5929;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5929;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5929;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1525",
+      "name": "A05E · No pudimos adjuntar la foto",
+      "controls": [
+        {
+          "id": "I113:1720;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1479"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6772;345:5702",
+          "name": "Acción / Elegir otra foto",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "309:4242"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6772;345:5707",
+          "name": "Acción / Continuar sin foto",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1548"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5961;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5961;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5961;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1548",
+      "name": "A06 · Revisa tu reporte",
+      "controls": [
+        {
+          "id": "I113:1761;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "I113:1777;110:352",
+          "name": "Editar",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1248"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I113:1793;110:352",
+          "name": "Editar",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1312"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I113:1807;110:352",
+          "name": "Editar",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1398"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I113:1822;110:352",
+          "name": "Editar",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1502",
+            "53:1479"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I113:1836;110:352",
+          "name": "Editar",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1479"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6789;345:5696",
+          "name": "Acción / Enviar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1610"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5993;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5993;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:5993;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1579",
+      "name": "A06T · Revisa tu reporte (con descripción)",
+      "controls": [
+        {
+          "id": "I113:1859;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "I113:1875;110:352",
+          "name": "Editar",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1248"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I113:1891;110:352",
+          "name": "Editar",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1312"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I113:1905;110:352",
+          "name": "Editar",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1398"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I113:1920;110:352",
+          "name": "Editar",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1502"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I113:1934;110:352",
+          "name": "Editar",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1479"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6798;345:5696",
+          "name": "Acción / Enviar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "373:2633"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6025;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6025;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6025;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1610",
+      "name": "A07 · Enviando reporte",
+      "controls": [
+        {
+          "id": "53:1610",
+          "name": "A07 · Enviando reporte",
+          "width": 390,
+          "height": 844,
+          "triggers": [
+            "AFTER_DELAY"
+          ],
+          "destinations": [
+            "53:1626"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6057;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6057;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6057;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1626",
+      "name": "A08 · Reporte recibido",
+      "controls": [
+        {
+          "id": "367:2510",
+          "name": "Activar avisos de avance",
+          "width": 358,
+          "height": 100,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "367:2523"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I370:2555;345:5672",
+          "name": "Acción / Ver estado",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1732"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I370:2555;345:5677;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I370:2555;345:5677;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I370:2555;345:5677;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1647",
+      "name": "C01 · Consulta tu reporte",
+      "controls": [
+        {
+          "id": "113:2083",
+          "name": "Código de seguimiento",
+          "width": 358,
+          "height": 84,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1672"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2093",
+          "name": "Acción / Consultar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1696"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2101",
+          "name": "Mis reportes",
+          "width": 358,
+          "height": 100,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1711"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6825;345:5653;110:308",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6825;345:5653;110:319",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1672",
+      "name": "C01F · Código ingresado",
+      "controls": [
+        {
+          "id": "113:2152",
+          "name": "Acción / Consultar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1732"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2160",
+          "name": "Mis reportes",
+          "width": 358,
+          "height": 100,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1711"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6863;345:5653;110:308",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6863;345:5653;110:313",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6863;345:5653;110:319",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1696",
+      "name": "C01E · Revisa el código",
+      "controls": [
+        {
+          "id": "113:2201",
+          "name": "Código de seguimiento",
+          "width": 358,
+          "height": 112,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "373:2645"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2211",
+          "name": "Acción / Borrar y volver a escribir",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2219",
+          "name": "Mis reportes",
+          "width": 358,
+          "height": 100,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1711"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6902;345:5653;110:308",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6902;345:5653;110:313",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6902;345:5653;110:319",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1711",
+      "name": "C02 · Mis reportes",
+      "controls": [
+        {
+          "id": "I113:2255;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "318:6081",
+          "name": "Reporte enviando",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "318:5420"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "318:6095",
+          "name": "UF-24K7",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1904"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "318:6108",
+          "name": "UF-23P2",
+          "width": 358,
+          "height": 100,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "318:5512"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "318:6123",
+          "name": "UF-22M9",
+          "width": 358,
+          "height": 100,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "318:5614"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "318:6137",
+          "name": "UF-19B4",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "318:5717"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "318:6152",
+          "name": "UF-18D1",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "318:5822"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6941;345:5653;110:308",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6941;345:5653;110:313",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6941;345:5653;110:319",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1732",
+      "name": "C03 · Estado del reporte",
+      "controls": [
+        {
+          "id": "I113:2296;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6980;345:5672",
+          "name": "Acción / Consultar otro código",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6980;345:5677;110:308",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6980;345:5677;110:313",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:6980;345:5677;110:319",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1760",
+      "name": "C04 · No encontramos ese código",
+      "controls": [
+        {
+          "id": "I113:2363;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1672"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7027;345:5672",
+          "name": "Acción / Corregir",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1672"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7027;345:5677;110:308",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7027;345:5677;110:313",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7027;345:5677;110:319",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1776",
+      "name": "B01 · Mapa de riesgos",
+      "controls": [
+        {
+          "id": "113:2394",
+          "name": "Filtrar mapa",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1825"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2425",
+          "name": "Marcador / zona aproximada",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1804"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2429",
+          "name": "Marcador / zona aproximada",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1804"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2433",
+          "name": "Marcador / zona aproximada",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1804"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7078;345:5653;110:326",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7078;345:5653;110:331",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1804",
+      "name": "B02 · Detalle de la zona",
+      "controls": [
+        {
+          "id": "I113:2465;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7117;345:5653;110:326",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7117;345:5653;110:331",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7117;345:5653;110:337",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1825",
+      "name": "B03 · Filtrar mapa",
+      "controls": [
+        {
+          "id": "I113:2520;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2559",
+          "name": "Caída o resbalón",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1844"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2574",
+          "name": "Golpe o choque",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "309:4321"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2593",
+          "name": "Otra situación",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "309:4334"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7156;345:5696",
+          "name": "Acción / Aplicar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6188;110:326",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6188;110:331",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6188;110:337",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1844",
+      "name": "B03S · Filtro seleccionado",
+      "controls": [
+        {
+          "id": "I113:2614;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2636",
+          "name": "Todas",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1825"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2653",
+          "name": "Caída o resbalón",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1825"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2668",
+          "name": "Golpe o choque",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "309:4321"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2687",
+          "name": "Otra situación",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "309:4334"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7164;345:5702",
+          "name": "Acción / Aplicar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "309:4347"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7164;345:5707",
+          "name": "Acción / Restablecer",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1825"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6220;110:326",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6220;110:331",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6220;110:337",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1863",
+      "name": "B04 · Sin resultados con este filtro",
+      "controls": [
+        {
+          "id": "113:2718",
+          "name": "Filtrar mapa",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "113:2751",
+          "name": "Acción / Quitar filtro",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7180;345:5653;110:326",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7180;345:5653;110:331",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7180;345:5653;110:337",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1887",
+      "name": "X01 · No pudimos enviar tu reporte",
+      "controls": [
+        {
+          "id": "I113:2012;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1579"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7219;345:5702",
+          "name": "Acción / Reintentar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1610"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7219;345:5707",
+          "name": "Acción / Volver a revisar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1579"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6263;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6263;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6263;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1904",
+      "name": "X02 · Seguimiento no disponible",
+      "controls": [
+        {
+          "id": "I113:2777;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7238;345:5672",
+          "name": "Acción / Reintentar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1732"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7238;345:5677;110:308",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7238;345:5677;110:313",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7238;345:5677;110:319",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "53:1920",
+      "name": "X03 · Mapa no disponible",
+      "controls": [
+        {
+          "id": "I113:2810;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7291;345:5672",
+          "name": "Acción / Reintentar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7291;345:5677;110:326",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7291;345:5677;110:331",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7291;345:5677;110:337",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "309:4181",
+      "name": "A03W · Lugar escrito",
+      "controls": [
+        {
+          "id": "I309:4182;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "309:4186",
+          "name": "Usar mi ubicación",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1335"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7344;345:5696",
+          "name": "Acción / Continuar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1548",
+            "53:1398"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6317;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6317;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6317;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "309:4242",
+      "name": "A05F · Foto agregada",
+      "controls": [
+        {
+          "id": "I309:4243;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "309:4248",
+          "name": "Descripción breve",
+          "width": 358,
+          "height": 148,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 3
+        },
+        {
+          "id": "309:4302",
+          "name": "Acción / Quitar foto",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1479"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7353;345:5696",
+          "name": "Acción / Revisar reporte",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1548"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6349;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6349;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6349;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "309:4321",
+      "name": "B03SG · Filtro: Golpe o choque",
+      "controls": [
+        {
+          "id": "I309:4322;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "309:4327",
+          "name": "Todas",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1825"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "309:4328",
+          "name": "Caída o resbalón",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1844"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "309:4329",
+          "name": "Golpe o choque",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1825"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "309:4330",
+          "name": "Otra situación",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "309:4334"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7362;345:5702",
+          "name": "Acción / Aplicar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "309:4347"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7362;345:5707",
+          "name": "Acción / Restablecer",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1825"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6381;110:326",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6381;110:331",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6381;110:337",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "309:4334",
+      "name": "B03SO · Filtro: Otra situación",
+      "controls": [
+        {
+          "id": "I309:4335;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "309:4340",
+          "name": "Todas",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1825"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "309:4341",
+          "name": "Caída o resbalón",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1844"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "309:4342",
+          "name": "Golpe o choque",
+          "width": 358,
+          "height": 78,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "309:4321"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "309:4343",
+          "name": "Otra situación",
+          "width": 358,
+          "height": 80,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1825"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7378;345:5702",
+          "name": "Acción / Aplicar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1863"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7378;345:5707",
+          "name": "Acción / Restablecer",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1825"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6413;110:326",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6413;110:331",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6413;110:337",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "309:4347",
+      "name": "B01F · Mapa filtrado",
+      "controls": [
+        {
+          "id": "309:4353",
+          "name": "Filtrar mapa",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "309:4357",
+          "name": "Marcador / zona aproximada",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1804"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "309:4359",
+          "name": "Marcador / zona aproximada",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1804"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "309:4656",
+          "name": "Acción / Quitar filtro",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7394;345:5653;110:326",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7394;345:5653;110:331",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7394;345:5653;110:337",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "318:5420",
+      "name": "C03.0 · Estado: Enviando",
+      "controls": [
+        {
+          "id": "I318:5421;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7433;345:5672",
+          "name": "Acción / Consultar otro código",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7433;345:5677;110:308",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7433;345:5677;110:313",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7433;345:5677;110:319",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "318:5512",
+      "name": "C03.2 · Estado: En revisión por Prevención",
+      "controls": [
+        {
+          "id": "I318:5513;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7480;345:5672",
+          "name": "Acción / Consultar otro código",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7480;345:5677;110:308",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7480;345:5677;110:313",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7480;345:5677;110:319",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "318:5614",
+      "name": "C03.3 · Estado: Acción asignada",
+      "controls": [
+        {
+          "id": "I318:5615;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7527;345:5672",
+          "name": "Acción / Consultar otro código",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7527;345:5677;110:308",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7527;345:5677;110:313",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7527;345:5677;110:319",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "318:5717",
+      "name": "C03.4 · Estado: Resuelto",
+      "controls": [
+        {
+          "id": "I318:5718;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7574;345:5672",
+          "name": "Acción / Consultar otro código",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7574;345:5677;110:308",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7574;345:5677;110:313",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7574;345:5677;110:319",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "318:5822",
+      "name": "C03.5 · Estado: No reparado",
+      "controls": [
+        {
+          "id": "I318:5823;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7621;345:5672",
+          "name": "Acción / Consultar otro código",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7621;345:5677;110:308",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7621;345:5677;110:313",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I357:7621;345:5677;110:319",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "367:2523",
+      "name": "N01 · Aviso de avance",
+      "controls": [
+        {
+          "id": "367:2527",
+          "name": "Notificación UFROSafe",
+          "width": 358,
+          "height": 142,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "318:5512"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "373:2633",
+      "name": "A07X · Enviando (sin conexión)",
+      "controls": [
+        {
+          "id": "373:2633",
+          "name": "A07X · Enviando (sin conexión)",
+          "width": 390,
+          "height": 844,
+          "triggers": [
+            "AFTER_DELAY"
+          ],
+          "destinations": [
+            "53:1887"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6511;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6511;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I391:6511;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "373:2645",
+      "name": "C01W · Código mal escrito",
+      "controls": [
+        {
+          "id": "373:2652",
+          "name": "Acción / Consultar",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1760"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "373:2654",
+          "name": "Mis reportes",
+          "width": 358,
+          "height": 100,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1711"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I373:2655;345:5653;110:308",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I373:2655;345:5653;110:313",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I373:2655;345:5653;110:319",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    },
+    {
+      "id": "395:3228",
+      "name": "A05IA · Foto no válida",
+      "controls": [
+        {
+          "id": "I395:3238;110:92",
+          "name": "Volver",
+          "width": 44,
+          "height": 44,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "I395:3245;345:5702",
+          "name": "Acción / Tomar otra foto",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "309:4242"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I395:3245;345:5707",
+          "name": "Acción / Continuar sin foto",
+          "width": 358,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [],
+          "unsupported": 0
+        },
+        {
+          "id": "I395:3247;110:290",
+          "name": "Inicio",
+          "width": 103.33333587646484,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1180"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I395:3247;110:295",
+          "name": "Seguimiento",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1647"
+          ],
+          "unsupported": 0
+        },
+        {
+          "id": "I395:3247;110:301",
+          "name": "Mapa",
+          "width": 103.33332824707031,
+          "height": 56,
+          "triggers": [
+            "ON_CLICK"
+          ],
+          "destinations": [
+            "53:1776"
+          ],
+          "unsupported": 0
+        }
+      ]
+    }
+  ]
+}
