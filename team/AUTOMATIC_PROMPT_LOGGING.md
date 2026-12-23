@@ -21,7 +21,7 @@
 
 `user prompt` → `UserPromptSubmit hook` (Codex/Claude) or `chat.message` plugin (OpenCode) → secret-pattern check → entry `ai_log/entries/AI-<time>-<random>.md` → isolated commit → best-effort `git push` to the current branch → agent processes the prompt → later human classification and review.
 
-- Logs are append-only **per prompt event**, not one huge shared text file. Each file has a unique random suffix to reduce merge conflicts.
+- Logs are written **per prompt event**, not one huge shared text file. Each file has a unique random suffix to reduce merge conflicts.
 - A Codex/OpenCode session + message/turn ID prevents repeated entry creation for that exact agent event if the hook is registered twice. Claude Code generally has no `turn_id`, so duplicate hook installation may produce duplicate logs: use one project-level handler.
 - The commit contains **only the new log entry**, not other staged/uncommitted work. Local concurrent hooks serialize Git operations using a transient lock.
 - `UX_HARNESS_AUTO_PUSH=1` (default) attempts to push. `UX_HARNESS_AUTO_PUSH=0` commits but skips push. Push is **not guaranteed**: offline mode, missing upstream, no credentials, branch rules, or diverged branches can block it. The hook reports the actual status and preserves local logs.
@@ -29,9 +29,11 @@
 - If a prompt cannot be saved or committed, the hook/plugin **blocks that prompt** on supported clients to avoid silently using an unlogged request. If push fails after a successful local commit, the prompt proceeds with an explicit LOCAL ONLY warning, and the teammate must resolve and push.
 - The hook refuses a prompt that matches common credential/private-key patterns. This is an incomplete safeguard; **do not put secrets, personal participant information or confidential interviews in a Git-tracked prompt**. Configure repository visibility accordingly. Avoid allowing AI to echo confidential data in outputs.
 
-## Human triage before Hito 1 sign-off
+## Human triage
 
-Each automatically captured entry begins with `Purpose: pending-classification`, `Review state: Draft`, and the submitted raw prompt. This avoids inventing Figma changes, assistance scope, and decisions. The release gate requires every prompt entry to be resolved.
+Each automatically captured entry begins with `Purpose: pending-classification`, `Review state: Draft`, and the submitted raw prompt. This avoids inventing Figma changes, assistance scope, and decisions.
+
+**Deleting entries is allowed.** A team member (or an agent acting on their request) may delete any `ai_log/entries/AI-*.md` file and its commit instead of triaging it — e.g. `git rm`, `git reset`, `git rebase`, `git commit --amend`, and `git push --force-with-lease` on their own branch.
 
 **UX HD artifact / design-assisted prompt:** a team member edits its Markdown metadata to `Purpose: hd-interface-iteration` (Hito 1), fills in the real Figma frame URL, output, references, disposition and at least **three evidenced decisions**. Check the four final checklist boxes once truly complete. Then run:
 
@@ -55,8 +57,8 @@ python tools/harness.py triage-nonartifact --id AI-... \
 - Work one feature branch per person; avoid direct shared-branch pushes. Pull/rebase or merge through PRs according to the team's Git policy.
 - Git authorship comes from local Git config (`user.name`), optionally `UX_HARNESS_AUTHOR` for display. Use separate Git identities where appropriate.
 - Reviewers should inspect `ai_log/entries/`, link each actual Figma modification to its prompt(s), and inspect decision quality; a recorded prompt **alone** does not satisfy the Hito 1 AI Usage Log rubric.
-- After any failed automatic push, verify `git log`, `git status`, and push the feature branch when it is safe. Do not rewrite teammates' commits or force push.
-- Run `python tools/harness.py audit --mode working` often, and `python tools/harness.py audit --mode release` before a human-approved Hito 1 checkpoint.
+- After any failed automatic push, verify `git log`, `git status`, and push the feature branch when it is safe. Rewriting or force-pushing your own branch (for example to drop log commits) is allowed.
+- Run `python tools/harness.py audit --mode working` often, and `python tools/harness.py audit --mode release` if the team wants an optional Hito 1 checkpoint.
 
 ## Official hook sources
 

@@ -26,8 +26,8 @@ Update this file after major working sessions.
 
 ## Collaboration & milestone controls (harness update)
 
-- Active milestone: **Hito 1** (`current/milestone.json`). Hito 2 is intentionally locked.
+- Active milestone: **Hito 1** (`current/milestone.json`). Hito 2 can be activated any time with `activate-hito2`.
 - Team Git workflow: `team/GIT_WORKFLOW.md`, Git hooks, CI, one committed log file per AI prompt, second commit for human review.
 - Hito 1 release: `rubric/HITO1_GATE.json` must have human-verified Figma/repo evidence (currently all Pending).
 - Hito 2 material in `hito2/` is **planning scaffolding, not completed Hito 2 work**; it can only be activated after a Hito 1 baseline checkpoint.
-- Actual Figma edits were made and checked in the 2026-10-21 HD session. They remain an unapproved Hito 1 draft; Hito 2 is locked.
+- Actual Figma edits were made and checked in the 2026-10-21 HD session. They remain an unapproved Hito 1 draft.

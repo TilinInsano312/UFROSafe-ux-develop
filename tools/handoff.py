@@ -105,7 +105,7 @@ def views() -> dict[str, str]:
     header = '> Generated from `handoff/sessions/` and `handoff/reviews/`. Do not edit manually. Refresh after integrating Git branches.\n\n'
     counters = {s: sum(e['state'] == s for e in items) for s in STATES}
     verified = sum(verification_label(e, reviewed) == 'Human reviewed' for e in items)
-    current = ['# UFROSafe — Current Handoff', '', header.rstrip(), '', f'**Active milestone:** `{stage}` (Hito 2 stays locked until the separate Hito 1 checkpoint).', '',
+    current = ['# UFROSafe — Current Handoff', '', header.rstrip(), '', f'**Active milestone:** `{stage}`.', '',
                f'**Tasks:** {len(items)} | Reported complete: {counters["reported-complete"]} | Human reviewed: {verified} | In progress: {counters["in-progress"]} | Blocked: {counters["blocked"]}', '']
     if last:
         current += ['## Latest update', '', f'- **When:** {md(last["recorded_at_utc"])}',

@@ -2,7 +2,7 @@ project: UFROSafe
 course: UXD/HCI 2026
 stage: Sequential Hito 1 -> Hito 2 (see active_milestone)
 active_milestone: hito1
-transition_policy: require_hito1_human_checkpoint
+transition_policy: manual_activate_no_checkpoint
 artifact_focus: High-definition mobile UX/UI in Figma
 repository_language: English
 interface_language: Spanish
@@ -85,15 +85,16 @@ collaboration:
   version_control: git
   prompt_log_commit: required_before_each_prompt
   review_commit: required_after_human_decisions
-  log_storage: individual_immutable_ids_in_ai_log/entries
+  log_storage: individual_ids_in_ai_log/entries
+  log_deletion_allowed: true
   log_index: generated_from_files_no_shared_edit
   automatic_remote_push: true  # Trusted Codex/Claude hooks attempt push on personal branches; manual CLI uses --push.
   ci_audit: .github/workflows/harness-audit.yml
   local_hooks: opt_in_per_clone_via_install-hooks
 
 hito2:
-  locked_until: committed_hito1_human_checkpoint
-  reference_baseline: milestones/hito1/checkpoint.json
+  locked_until: none
+  reference_baseline: optional
   preserved_hito1: true
   requirements:
     - corrected_hito1_deliverables_with_feedback

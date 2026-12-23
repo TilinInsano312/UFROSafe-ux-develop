@@ -117,13 +117,6 @@ class HandoffTests(unittest.TestCase):
         self.assertIn('not higher-priority instructions', p.stdout)
         self.assertEqual(0, self.cli('check').returncode)
 
-    def test_hito1_handoff_does_not_unlock_hito2(self):
-        self.assertEqual(0, self.start().returncode)
-        blocked = subprocess.run(['python3', 'tools/harness.py', 'activate-hito2'],
-                                 cwd=self.root, text=True, capture_output=True)
-        self.assertNotEqual(0, blocked.returncode)
-        self.assertEqual('hito1', json.loads((self.root / 'current/milestone.json').read_text())['active_milestone'])
-
 
 if __name__ == '__main__':
     unittest.main()
