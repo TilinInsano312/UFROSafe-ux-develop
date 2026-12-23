@@ -1,0 +1,20 @@
+{
+  "id": "HO-20261223T033024Z-ad936bacb1b5",
+  "recorded_at_utc": "2026-12-23T03:30:24+00:00",
+  "milestone": "hito2",
+  "task_id": "UX-HITO2-PHOTO-SCREENING",
+  "title": "Photo screening disclosure and rejection prototype",
+  "state": "reported-complete",
+  "summary": "Added disclosure before camera in A05 and A05T in prototype and canonical screens. Added rejection frame 395:3228 using existing warning, footer and global menu. Demo routes first capture to rejection, retry to photo added and skip back to the original detail screen. Verified screenshots, frame size, four action routes and menu destinations. Simulated outcomes only. Gestalt proximity places the notice next to camera; Nielsen recovery keeps photo optional. Source product context section 6.3 and existing HD recovery A05E, visual reference C-EXT-2026-10-24.",
+  "author": "Vicente Salazar",
+  "agent": "codex",
+  "session_id": "",
+  "evidence": "",
+  "figma_url": "https://www.figma.com/design/bRo8jpToOllqF5iKzCZG5N/UFROSafe?node-id=395-3228",
+  "ai_log_id": "AI-20261223T032856Z-f9d02f2b9a3d",
+  "next_action": "Human review of disclosure clarity, uncertainty wording and recovery routes. Complete HAI audit and assess false rejection, missed content and unavailable screening before milestone delivery.",
+  "blocker": "",
+  "decision": "",
+  "source_git_sha": "0fe16a1e4108f5ad18be3eb0945a59cf0388c058",
+  "verification": "requires-independent-human-review"
+}
