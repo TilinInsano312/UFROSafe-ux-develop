@@ -1,0 +1,17 @@
+{
+  "id": "ERR-20261223T024705Z-1745b7e4e6",
+  "status": "proposed",
+  "applies_to": "hito1",
+  "title": "Check gaps around persistent navigation",
+  "observed_error": "B03S and A02I had a zero-pixel gap between the last action and the newly added menu.",
+  "root_cause": "The menu was appended beside the existing action stack in a zero-gap layout.",
+  "correction": "Added 16 px before standalone menus and bottom breathing room in content. Rechecked fixed frame geometry.",
+  "future_instruction": "Measure the gap between the action stack and persistent navigation and verify bottom clearance in scrollable content at the existing frame size.",
+  "evidence": "Figma 53:1844 and 53:1291",
+  "source_log": "AI-20261223T024130Z-dd8d506e7ee5",
+  "reported_by": "Vicente Salazar",
+  "reported_at_utc": "2026-12-23T02:47:05+00:00",
+  "reviewed_by": null,
+  "reviewed_at_utc": null,
+  "review_reason": null
+}

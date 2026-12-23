@@ -1,0 +1,17 @@
+{
+  "id": "ERR-20261206T180324Z-3eac322bc9",
+  "status": "proposed",
+  "applies_to": "hito1",
+  "title": "Check corrective actions and selected badges across alternate screens",
+  "observed_error": "A02, A02I and B03S still used text-only footer actions despite the established outline pattern. In B03S the selected white icon discs measured 1.13:1 against the blue tile.",
+  "root_cause": "Earlier passes targeted secondary components and a narrow set of action names. Text-variant alternatives and selected white badges were left outside those checks.",
+  "correction": "Applied the existing outlined secondary variant to three actions in both sets of screens and added blue outlines to four selected badges. Verified 10.19:1 label contrast and 7.25:1 selected badge boundary contrast.",
+  "future_instruction": "Audit actions by role across alternate privacy and map filter states. Check the visible boundary of selected badges on the actual selected surface, including white badges, while preserving the selection checkmark and primary action hierarchy.",
+  "evidence": "Figma 53:1269, 53:1291, 53:1844 and ai_log/entries/AI-20261206T180117Z-eb57e5ba2365.md; related proposal ERR-20261205T212452Z-240f8550fa",
+  "source_log": "AI-20261025T001154Z-a92cf99888c6",
+  "reported_by": "Vicente Salazar (Codex-assisted proposal)",
+  "reported_at_utc": "2026-12-06T18:03:24+00:00",
+  "reviewed_by": null,
+  "reviewed_at_utc": null,
+  "review_reason": null
+}

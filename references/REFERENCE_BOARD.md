@@ -51,6 +51,13 @@ Do not use “modern app” as a style brief. Add concrete references for:
 
 Each visual reference must include **Borrow / Avoid / Why**.
 
+### Registered visual references
+
+- **C-EXT-2026-10-24** — `references/external/Captura de pantalla 2026-10-24 193549.png`, supplied by the team; field-maintenance app concept, original author/link pending. Figma card `C · Referencia externa 2026-10-24` (node 115:3607).
+  - Borrow: warm off-white base, floating dark pill navigation with warm active state, 44 px circular icon buttons, icon + short label option tiles, fewer words per screen.
+  - Avoid: KPI/metric tiles, revenue or performance numbers, personal greeting/avatar (implies login), AI chat bar, dense status dashboards.
+  - Why: a team member judged HD v1 too text-heavy and generic; iconography and a warmer tone support recognition and personality while the report action stays dominant. Applied in HD v2 (`current/HITO1_HD_V2_ITERATION.md`).
+
 ## Section D — Design principles extracted from references
 
 The board should end with 5–8 short principles, for example:

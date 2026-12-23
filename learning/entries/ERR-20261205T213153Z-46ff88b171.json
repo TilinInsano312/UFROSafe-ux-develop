@@ -1,0 +1,17 @@
+{
+  "id": "ERR-20261205T213153Z-46ff88b171",
+  "status": "proposed",
+  "applies_to": "hito1",
+  "title": "Check mascot background against the actual app canvas",
+  "observed_error": "The team requested a more visible mascot background. On H00 and A08 the peach disc and warm canvas measured 1.02:1, and the disc was difficult to distinguish at mobile size.",
+  "root_cause": "Two light warm surfaces had near-identical luminance, and the mascot shared the soft brand-accent token also used by chips.",
+  "correction": "Bound the four mascot discs to a dedicated blue surface token. The new disc measures 1.58:1 against the warm canvas and the main dark blue silhouette measures 5.81:1 against the disc.",
+  "future_instruction": "When refining the mascot, inspect both the 52 px Home disc and the 112 px receipt disc at phone scale. Compare the disc with the actual canvas and the bird silhouette, and keep the report CTA visually dominant.",
+  "evidence": "Figma H00 53:1180 and A08 53:1626; ai_log/entries/AI-20261205T213003Z-0bbdf5214ccb.md",
+  "source_log": "AI-20261025T001154Z-a92cf99888c6",
+  "reported_by": "Vicente Salazar (Codex-assisted proposal)",
+  "reported_at_utc": "2026-12-05T21:31:53+00:00",
+  "reviewed_by": null,
+  "reviewed_at_utc": null,
+  "review_reason": null
+}

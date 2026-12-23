@@ -1,0 +1,20 @@
+{
+  "id": "HO-20261205T212510Z-1d8d9593ff12",
+  "recorded_at_utc": "2026-12-05T21:25:10+00:00",
+  "milestone": "hito1",
+  "task_id": "UX-HITO1-HD-02",
+  "title": "UFROSafe HD v2 location and back button contrast",
+  "state": "reported-complete",
+  "summary": "Updated 16 location and return footer controls across prototype and canonical screens to the outlined secondary variant 110:39. Updated AppBar back control 110:92 and verified 56 visible instances at 44 x 44 px. Verified 10.19:1 footer label contrast and 7.35:1 outlines against the page. Reviewed A03S and A03D prototype renders and canonical A03S. Prototype click-through and independent decisions remain pending.",
+  "author": "Vicente Salazar",
+  "agent": "codex",
+  "session_id": "01a15c41-4c8c-74a0-94da-3886fa905588",
+  "evidence": "learning/entries/ERR-20261205T212452Z-240f8550fa.json",
+  "figma_url": "https://www.figma.com/design/bRo8jpToOllqF5iKzCZG5N/UFROSafe?node-id=53-1335",
+  "ai_log_id": "AI-20261205T212159Z-8aaf871acc8c",
+  "next_action": "Independently assess the outlined secondary hierarchy, AppBar arrow visibility, and existing labels and paths in the prototype. Record three reasoned decisions and verify the handoff.",
+  "blocker": "",
+  "decision": "",
+  "source_git_sha": "0a132445f5a386c7d0ece4ab7b1eba7e644d994a",
+  "verification": "requires-independent-human-review"
+}

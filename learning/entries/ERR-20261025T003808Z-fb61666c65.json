@@ -1,0 +1,17 @@
+{
+  "id": "ERR-20261025T003808Z-fb61666c65",
+  "status": "proposed",
+  "applies_to": "both",
+  "title": "Keep prototype/example disclaimers out of the HD device frame",
+  "observed_error": "HD v1 frames placed meta text inside the UI: 'PROTOTIPO · EJEMPLO' header (A06, A08), 'En este prototipo, toca el campo para cargar un ejemplo' (A03), 'Código de ejemplo · no corresponde a un reporte real' (A08), 'Este prototipo no contiene reportes reales' and 'Ver estructura de un detalle' (B01), plus 'Probar…' buttons. A team member judged the screens text-heavy and generic and asked to remove these texts.",
+  "root_cause": "Honesty requirements (DESIGN_SYSTEM_RULES section 7, no invented data) were satisfied by writing disclaimers and prototype-only controls into the UI instead of off-screen annotations; no icon set existed, so meaning relied on long text.",
+  "correction": "HD v2 (AI-20261025T001154Z-a92cf99888c6) moved every example/simulation disclaimer to the off-screen Prototype guide (53:2071) and HD rationale annotations, replaced 'Probar…' buttons with natural actions, an AFTER_TIMEOUT transition and flow starting points (04, 07), and added labeled Lucide icons. Audit found 0 matching meta strings in UI text.",
+  "future_instruction": "In Figma HD screens, never place 'prototipo', 'ejemplo', 'simulado', 'DEMO' or validation-pending notes inside the device frame; record them in an off-screen annotation next to the frame. Reach prototype-only states through natural UI actions, timeouts or flow starting points, not meta buttons. Pair every functional icon with a visible text label. Note: DESIGN_SYSTEM_RULES section 7 still says example data should be labeled; the team should reword it to 'labeled in annotations'.",
+  "evidence": "Figma v1 screenshots taken 2026-10-24 of 53:1312 (A03), 53:1548 (A06), 53:1626 (A08), 53:1776 (B01); request AI-20261025T000014Z-ff5f89804671; v2 audit in current/HITO1_HD_V2_ITERATION.md (commit 1c7639e)",
+  "source_log": "AI-20261021T025813Z-2eb665194d6e",
+  "reported_by": "Claude Code for Vicente Salazar",
+  "reported_at_utc": "2026-10-25T00:38:08+00:00",
+  "reviewed_by": null,
+  "reviewed_at_utc": null,
+  "review_reason": null
+}

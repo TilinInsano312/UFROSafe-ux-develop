@@ -14,6 +14,7 @@ Update this file after major working sessions.
 - 2026-10-21: HD draft built in the existing [UFROSafe file](https://www.figma.com/design/bRo8jpToOllqF5iKzCZG5N/UFROSafe?node-id=53-1180): 35 screens/states, 59 component variants, 128 prototype reactions. See [implementation evidence](HITO1_HD_IMPLEMENTATION.md) and [frame ledger](figma-hito1-state.json).
 - Ten working pages added; original flow, CJM and benchmark pages preserved. Six original reference images imported without content edits.
 - Agent structural checks and representative screenshot inspection completed; no human review or user testing claimed.
+- 2026-10-25: HD v2 iteration (AI-20261025T001154Z-a92cf99888c6): all 35 prototype frames rebuilt in place with a new v2 component library, 34 Lucide icons, warm base + bandurria accent, bandurria mascot and an illustrative campus map; example/"prototipo" text removed from the UI and documented off-screen. See [v2 evidence](HITO1_HD_V2_ITERATION.md). Six agent-chosen decisions await human accept/correct/reject.
 
 ## Pending human inputs
 

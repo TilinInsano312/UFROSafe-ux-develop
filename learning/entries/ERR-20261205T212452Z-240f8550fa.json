@@ -1,0 +1,17 @@
+{
+  "id": "ERR-20261205T212452Z-240f8550fa",
+  "status": "proposed",
+  "applies_to": "hito1",
+  "title": "Check action boundaries as well as foreground contrast",
+  "observed_error": "Live A03S and A03D had unbounded Cambiar lugar and Volver text actions despite 7.35:1 label contrast. The white AppBar back disc measured 1.12:1 against the warm canvas.",
+  "root_cause": "The footer actions used Button Text/Default and the shared back disc had no outline. A previous pass covered the Secondary variant without checking visually equivalent actions by role.",
+  "correction": "Applied Button Secondary/Default to correction and return actions and outlined the shared AppBar back control. Verified outline-to-page contrast of 7.35:1 and 56 px footer and 44 px header target heights.",
+  "future_instruction": "When checking UFROSafe action visibility, inventory correction and return controls by user task as well as component variant. Measure the control boundary against the nearby surface and inspect the mobile render alongside foreground contrast. Use the existing outlined secondary style for prominent recovery or return actions.",
+  "evidence": "Figma A03S 53:1335 and A03D 53:1358; AppBar back 110:92 and Button Secondary 110:39; ai_log/entries/AI-20261205T212159Z-8aaf871acc8c.md",
+  "source_log": "AI-20261025T001154Z-a92cf99888c6",
+  "reported_by": "Vicente Salazar (Codex-assisted proposal)",
+  "reported_at_utc": "2026-12-05T21:24:52+00:00",
+  "reviewed_by": null,
+  "reviewed_at_utc": null,
+  "review_reason": null
+}

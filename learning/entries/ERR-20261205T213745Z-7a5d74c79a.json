@@ -1,0 +1,17 @@
+{
+  "id": "ERR-20261205T213745Z-7a5d74c79a",
+  "status": "proposed",
+  "applies_to": "hito1",
+  "title": "Judge mascot backgrounds in context",
+  "observed_error": "The member rejected the blue mascot background and requested restoration. The previous audit showed higher disc-to-canvas contrast, but the team member preferred the original visual treatment.",
+  "root_cause": "The color choice optimized local differentiation. The numeric result could not establish whether the team would accept the visual fit.",
+  "correction": "Restored the original peach fill and accent/brandSoft binding in all four H00 and A08 frames and removed the unused trial token.",
+  "future_instruction": "Treat contrast measurements and visual acceptance as separate checks for decorative brand elements. Inspect the rendered artwork at both product sizes and record member feedback before treating a color as accepted.",
+  "evidence": "Figma H00 53:1180 and A08 53:1626; prior proposal ERR-20261205T213153Z-46ff88b171; correction log AI-20261205T213630Z-3e6a913d1148",
+  "source_log": "AI-20261205T213003Z-0bbdf5214ccb",
+  "reported_by": "Vicente Salazar (Codex-assisted proposal)",
+  "reported_at_utc": "2026-12-05T21:37:45+00:00",
+  "reviewed_by": null,
+  "reviewed_at_utc": null,
+  "review_reason": null
+}

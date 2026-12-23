@@ -1,0 +1,17 @@
+{
+  "id": "ERR-20261205T082241Z-73c67392fb",
+  "status": "proposed",
+  "applies_to": "hito1",
+  "title": "Separate page actions from navigation and show multiline affordance",
+  "observed_error": "Human feedback identified crowded secondary actions and a short description field. Live v2 inspection confirmed C03 had an 8 px action-to-navbar gap and A05/A05T used a 56 px description area.",
+  "root_cause": "A compact shared action stack and single-line Field sizing were reused for different roles without a final task-specific spacing check.",
+  "correction": "Updated C03 separation to 24 px, navbar insets and item gaps to 12 px with 56 px targets, and description areas to 120 px in prototype and canonical copies. Strengthened secondary button and pastel container boundaries.",
+  "future_instruction": "Before closing an HD iteration, measure the gap between page CTAs and global navigation, inspect multiline input affordance, and compare canonical and prototype copies. Preserve touch targets and verify actual rendered variable colors rather than treating successful API writes as visual proof.",
+  "evidence": "current/HITO1_HD_CONTRAST_SPACING_2026-12-05.json; Figma 53:1732 and 53:1502; correction log AI-20261205T081156Z-fc942ce775f0",
+  "source_log": "AI-20261025T001154Z-a92cf99888c6",
+  "reported_by": "Vicente Salazar (Codex-assisted proposal; independent approval pending)",
+  "reported_at_utc": "2026-12-05T08:22:41+00:00",
+  "reviewed_by": null,
+  "reviewed_at_utc": null,
+  "review_reason": null
+}
