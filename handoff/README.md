@@ -71,7 +71,7 @@ If no remote upstream or commit authorization exists, the command will surface a
 
 1. Every report is a statement by its author; an AI-generated summary is **not proof** that the Figma action happened. `reported-complete` without separate review is explicitly labeled **Awaiting human review**.
 2. Do not treat Handoff as course UX Research; Hito 1 personas/Canvas/CJM/low-fi remain human authored. Avoid prompts that generate prohibited Hito 1 deliverables. Keep repository documentation in English, Figma UI in Spanish.
-3. Handoff does **not** unlock Hito 2. Only the pre-existing human Hito 1 rubric checkpoint and `activate-hito2` can do that. The Hito 1 handoff remains in Git for the Hito 2 baseline.
+3. Hito 2 is activated with `activate-hito2`; no checkpoint is required. The Hito 1 handoff remains in Git for the Hito 2 baseline.
 4. Store no secrets, identifiable research participants, private credentials or unapproved institutional claims. Handoff entries are committed to a shared repository.
 5. Git stores descriptions and links, **not Figma revision snapshots**. Create a named Figma version for the Hito 1 baseline, and preserve its link. Never claim to have verified Figma using this CLI.
 6. Run `python tools/handoff.py check` to validate record format and links. It cannot verify actual visual quality or that somebody truly clicked through Figma.

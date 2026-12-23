@@ -12,9 +12,9 @@
 
 `python tools/harness.py audit --mode working` — verify structure and draft/reviewed entries while working. `--mode release` — verify all entries reviewed; Hito 1 also requires gate evidence.
 
-`python tools/harness.py checkpoint-hito1 --reviewer "Name" --figma-url https://www.figma.com/design/... --confirm-figma-reviewed --confirm-rubric-reviewed --push` — human sign-off; requires clean Git state, all Hito 1 rubric fields evidenced and zero Draft entries.
+`python tools/harness.py checkpoint-hito1 --reviewer "Name" --figma-url https://www.figma.com/design/... --confirm-figma-reviewed --confirm-rubric-reviewed --push` — optional human sign-off; requires clean Git state, all Hito 1 rubric fields evidenced and zero Draft entries.
 
-`python tools/harness.py activate-hito2 --push` — blocked without a committed Hito 1 checkpoint. Commits the milestone transition; subsequent prompts belong to Hito 2.
+`python tools/harness.py activate-hito2 --push` — no checkpoint required. Commits the milestone transition; subsequent prompts belong to Hito 2.
 
 Neither CLI nor hooks can inspect Figma's server-side design or capture prompts typed directly in other apps. They validate repository records and stage transitions only.
 

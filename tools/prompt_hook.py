@@ -112,8 +112,8 @@ def capture(payload: dict, client: str) -> int:
         stage = harness.milestone()
     except Exception:
         return response(client, 'Cannot read active milestone.', block=True)
-    if stage not in ('hito1', 'hito2') or (stage == 'hito2' and not harness.CHECKPOINT1.exists()):
-        return response(client, 'Invalid milestone state; Hito 2 requires the Hito 1 checkpoint.', block=True)
+    if stage not in ('hito1', 'hito2'):
+        return response(client, 'Invalid milestone state.', block=True)
 
     try:
         rules = learning.active_for_milestone(stage)

@@ -22,21 +22,17 @@
 
 **Gate 9 — Prompt log closure.** Each AI prompt has a log entry committed **before** agent use. After real human review and at least 3 reasoned decisions per artifact, `review-log` commits the completed entry. Run `audit --mode release` when ready.
 
-### Human checkpoint and phase change
+### Phase change
 
-Hito 2 CANNOT START simply because HD screens exist. All Hito 1 Gate 8 and 9 evidence must be documented and reviewed by the team. To freeze the basis (after committing evidence changes):
+The team can switch to Hito 2 at any time; no Hito 1 checkpoint, release audit or log triage is required:
 
 ```bash
-python tools/harness.py audit --mode release
-python tools/harness.py checkpoint-hito1 --reviewer "Human reviewer" \
-  --figma-url "https://www.figma.com/design/ACTUAL_LINK" \
-  --confirm-figma-reviewed --confirm-rubric-reviewed --push
 python tools/harness.py activate-hito2 --push
 ```
 
-The checkpoint stores who reviewed, the Figma link and baseline Git SHA. It is a **team sign-off**, not an automated claim of official teacher approval, and not a backup of actual Figma frames. Preserve a named Hito 1 version in Figma manually before editing it for Hito 2. Do not remove Hito 1 sources/AI logs when activating Hito 2. Release commands require a clean Git working tree.
+`checkpoint-hito1` remains available as an optional team sign-off record, but it is not a precondition.
 
-## Hito 2 (locked until the preceding transition succeeds)
+## Hito 2
 
 **Gate 10 — Hito 1 corrections.** Review class/peer/teaching-assistant feedback, update the Hito 1 HD design, and record what changed. Retain the original checkpoint link/version and evidence rather than rewriting history.
 
@@ -52,6 +48,8 @@ The checkpoint stores who reviewed, the Figma link and baseline Git SHA. It is a
 
 ## Global quality checks
 
+- Team members may delete AI log entries (`ai_log/entries/AI-*.md`) and their commits, including amending, resetting, rebasing or force-pushing their own branches. Deleting a log is a valid alternative to triaging it.
+
 - Every meaningful HD design choice must be connected to a reference and an observable UX/usability effect. Avoid generic visual patterns used without context.
 - Every prompt that changes or influences UX must be committed on the contributor's branch, pushed when appropriate and later reviewed.
 - Separate *course-approved facts*, *human artifacts*, *project design hypotheses*, and *pending institutional validation*.
@@ -63,14 +61,14 @@ Codex and Claude Code have project-scoped `UserPromptSubmit` lifecycle hooks; Op
 
 ## Continuous improvement and source context (Hito 1 and Hito 2)
 
-At the start of **each** task: read `context/README.md`, the brief/open questions, original source evidence, and currently approved `learning/APPROVED_RULES.md`; make the HD iteration for the current milestone only. When a reviewer points out a specific mistake (wrong hierarchy, generic components, inconsistent privacy semantics, unsupported text, unmet Fitts/Hick/Nielsen/accessibility check, or broken Figma link), identify the actual screen and log ID, correct the observable defect, **propose** a reusable rule with `tools/learning.py report`, obtain approval by a second team member, and verify that it appears in approved rules. Proposed/rejected lessons do not instruct the agent. The Codex/Claude hooks and OpenCode plugin inject approved active-stage lessons into subsequent turns. No rule may remove Hito 1 restrictions, replace human-produced research artifacts, invent official UFRO facts, or activate Hito 2 early. Track changes and approvals via ordinary reviewable Git commits/PRs.
+At the start of **each** task: read `context/README.md`, the brief/open questions, original source evidence, and currently approved `learning/APPROVED_RULES.md`; make the HD iteration for the current milestone only. When a reviewer points out a specific mistake (wrong hierarchy, generic components, inconsistent privacy semantics, unsupported text, unmet Fitts/Hick/Nielsen/accessibility check, or broken Figma link), identify the actual screen and log ID, correct the observable defect, **propose** a reusable rule with `tools/learning.py report`, obtain approval by a second team member, and verify that it appears in approved rules. Proposed/rejected lessons do not instruct the agent. The Codex/Claude hooks and OpenCode plugin inject approved active-stage lessons into subsequent turns. No rule may replace human-produced research artifacts or invent official UFRO facts. Track changes and approvals via ordinary reviewable Git commits/PRs.
 
 Store newly delivered project files in `context/inbox/` pending human source approval; keep original data under `sources/` as the canonical supplied evidence. `context/decisions/` is for dated, evidenced, human-approved project decisions. Document conflicting inputs as open questions rather than silently reconciling them.
 
 ## Updating visual instructions in a shared repository
 
-Read the **Design Customization Guide** in `README.md`. A team member changes `design/DESIGN_CONSTRAINTS.md`, commits the change on their feature branch, requests another member's review, and runs `python tools/design_rules.py check`. Future trusted Codex and Claude Code prompt hooks and the OpenCode plugin reload the **current text** and record its SHA-256 revision in each AI log. A constraint is not verified merely because it was loaded: human reviewers must check the resulting Figma frames, log UX-specific judgments and preserve the Hito 1 → Hito 2 boundary.
+Read the **Design Customization Guide** in `README.md`. A team member changes `design/DESIGN_CONSTRAINTS.md`, commits the change on their feature branch, requests another member's review, and runs `python tools/design_rules.py check`. Future trusted Codex and Claude Code prompt hooks and the OpenCode plugin reload the **current text** and record its SHA-256 revision in each AI log. A constraint is not verified merely because it was loaded: human reviewers must check the resulting Figma frames, log UX-specific judgments.
 
 ## Gate H — continuity of UX implementation across coding agents
 
-All stages use the `handoff/` subsystem. At task start, read `python tools/handoff.py show` after synchronizing teammate changes. At meaningful progress or session close, **record actual actions** (never automatically infer completed work from submitting a prompt), including task ID, state, evidence, AI log reference and next action. Each entry is Git committed to its author's branch. Only a different human can mark an entry evidence-reviewed via `handoff.py verify`. After team PR merges, regenerate shared `CURRENT_HANDOFF.md`, `PROGRESS.md`, `TASKS.md`, `DECISIONS.md` with `handoff.py refresh --commit`. Hito 1 closure still relies on separate UX rubric sign-off; use reviewed Hito 1 handoff as context for Hito 2, not as approval.
+All stages use the `handoff/` subsystem. At task start, read `python tools/handoff.py show` after synchronizing teammate changes. At meaningful progress or session close, **record actual actions** (never automatically infer completed work from submitting a prompt), including task ID, state, evidence, AI log reference and next action. Each entry is Git committed to its author's branch. Only a different human can mark an entry evidence-reviewed via `handoff.py verify`. After team PR merges, regenerate shared `CURRENT_HANDOFF.md`, `PROGRESS.md`, `TASKS.md`, `DECISIONS.md` with `handoff.py refresh --commit`. Use Hito 1 handoff as context for Hito 2.

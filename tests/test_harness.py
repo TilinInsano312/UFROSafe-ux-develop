@@ -89,10 +89,11 @@ class HarnessTests(unittest.TestCase):
         self.assertIn('docs(ai-log): review', self.git('log', '-1', '--format=%s'))
         self.assertEqual(0, self.cli('audit', '--mode', 'working').returncode)
 
-    def test_hito2_is_locked_without_checkpoint(self):
-        blocked = self.cli('activate-hito2')
-        self.assertNotEqual(0, blocked.returncode)
-        self.assertEqual('hito1', json.loads((self.root / 'current/milestone.json').read_text())['active_milestone'])
+    def test_hito2_activates_without_checkpoint(self):
+        active = self.cli('activate-hito2')
+        self.assertEqual(0, active.returncode, active.stdout + active.stderr)
+        self.assertEqual('hito2', json.loads((self.root / 'current/milestone.json').read_text())['active_milestone'])
+        self.assertEqual(0, self.cli('audit', '--mode', 'working').returncode)
 
     def test_human_checkpoint_enables_hito2(self):
         gate_path = self.root / 'rubric/HITO1_GATE.json'

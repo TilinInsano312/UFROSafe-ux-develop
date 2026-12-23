@@ -150,8 +150,6 @@ def create_entry(args: argparse.Namespace, auto_commit: bool) -> int:
     stage = milestone()
     if stage == 'hito1' and args.purpose != 'hd-interface-iteration':
         die('Hito 1 only permits AI-assisted HD interface iteration; research/Personas/Canvas/CJM/flows/Low-Fi are human work.')
-    if stage == 'hito2' and not CHECKPOINT1.exists():
-        die('Hito 2 requires an existing Hito 1 baseline checkpoint.')
     if auto_commit:
         require_git()
         ensure_branch()
@@ -363,19 +361,6 @@ def run_audit(mode: str) -> list[str]:
             issues.append(f'Missing source: {rel}')
     if milestone() != config_stage():
         issues.append('active milestone mismatch between harness.yaml and current/milestone.json')
-    if milestone() == 'hito2':
-        if not CHECKPOINT1.exists():
-            issues.append('Hito 2 active without a Hito 1 checkpoint')
-        else:
-            cp = load_json(CHECKPOINT1)
-            for field in ('baseline_git_commit', 'reviewed_by', 'figma_prototype_url', 'reviewed_at_utc'):
-                if not cp.get(field):
-                    issues.append(f'Hito 1 checkpoint missing: {field}')
-            if not cp.get('figma_manually_reviewed') or not cp.get('rubric_manually_reviewed'):
-                issues.append('Hito 1 checkpoint has no explicit human review confirmations')
-            if git('rev-parse', '--show-toplevel', check=False).returncode == 0:
-                if git('ls-files', '--error-unmatch', repo_path(CHECKPOINT1), check=False).returncode:
-                    issues.append('Hito 1 checkpoint is not tracked in Git')
     # Check current design instructions and their mandatory agent entry points.
     try:
         import design_rules
@@ -457,18 +442,10 @@ def cmd_activate_hito2(args: argparse.Namespace) -> int:
         die('Hito 2 already active.')
     require_git()
     ensure_branch()
-    if not CHECKPOINT1.is_file():
-        die('No Hito 1 checkpoint. Finish and human-review Hito 1 first.')
-    if git('ls-files', '--error-unmatch', repo_path(CHECKPOINT1), check=False).returncode:
-        die('Hito 1 checkpoint is not committed in Git.')
-    issues = run_audit('release')
-    if issues:
-        die('Hito 1 is not ready for transition:\n - ' + '\n - '.join(issues))
-    ensure_clean()
     state = load_json(STATE)
     state['active_milestone'] = 'hito2'
     state['hito2_activated_at_utc'] = timestamp()
-    state['hito1_checkpoint_path'] = 'milestones/hito1/checkpoint.json'
+    state['hito1_checkpoint_path'] = 'milestones/hito1/checkpoint.json' if CHECKPOINT1.is_file() else None
     config = CONFIG.read_text(encoding='utf-8')
     new_config, n = re.subn(r'(?m)^active_milestone:\s*hito1\s*$', 'active_milestone: hito2', config)
     if n != 1:
@@ -476,7 +453,7 @@ def cmd_activate_hito2(args: argparse.Namespace) -> int:
     CONFIG.write_text(new_config, encoding='utf-8')
     save_json(STATE, state)
     commit_files([CONFIG, STATE], 'chore(milestone): activate Hito 2 from Hito 1 baseline', push=args.push)
-    print('Hito 2 ACTIVE. Hito 1 evidence and Figma baseline remain intact.')
+    print('Hito 2 ACTIVE.')
     return 0
 
 
@@ -609,7 +586,7 @@ def main() -> int:
     p.add_argument('--confirm-rubric-reviewed', action='store_true')
     p.add_argument('--push', action='store_true')
     p.set_defaults(func=cmd_checkpoint_hito1)
-    p = commands.add_parser('activate-hito2', help='Activate Hito 2 only with committed Hito 1 checkpoint')
+    p = commands.add_parser('activate-hito2', help='Activate Hito 2 (no Hito 1 checkpoint required)')
     p.add_argument('--push', action='store_true')
     p.set_defaults(func=cmd_activate_hito2)
     p = commands.add_parser('install-hooks', help='Enable shared Git hooks in this clone')

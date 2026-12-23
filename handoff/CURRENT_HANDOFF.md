@@ -2,7 +2,7 @@
 
 > Generated from `handoff/sessions/` and `handoff/reviews/`. Do not edit manually. Refresh after integrating Git branches.
 
-**Active milestone:** `hito1` (Hito 2 stays locked until the separate Hito 1 checkpoint).
+**Active milestone:** `hito1`.
 
 **Tasks:** 0 | Reported complete: 0 | Human reviewed: 0 | In progress: 0 | Blocked: 0
 
