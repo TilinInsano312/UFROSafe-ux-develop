@@ -1,0 +1,17 @@
+{
+  "id": "ERR-20261217T001125Z-a7e205198f",
+  "status": "proposed",
+  "applies_to": "both",
+  "title": "New HD components must use existing text styles and type scale",
+  "observed_error": "StatusHeader (24 texts), StatusStep (6 texts) and the C03.x code row were created without UFROSafe text styles and with off-scale sizes 13/15/20 px; the tracking code was also shown in two different ways (CodeBlock card in A08 vs ad-hoc row in C03.x).",
+  "root_cause": "Components were built quickly with raw font settings instead of binding the 10 existing UFROSafe/* text styles and reusing/extending the existing CodeBlock component.",
+  "correction": "Bound all texts to UFROSafe/* styles, added CodeBlock Size=Compact and replaced the ad-hoc rows; verified 0 unstyled/off-scale texts in HD frames.",
+  "future_instruction": "When creating or editing an HD component or frame, bind every text to an existing UFROSafe/* text style (no raw sizes outside 12/14/16/18/24/28/30) and extend an existing component with a variant before building an ad-hoc equivalent; run an unstyled-text check before reporting completion.",
+  "evidence": "context/inbox/2026-12-16_ui-consistency-audit-plan.md (T1, B4); Figma 315:4728, 315:4788, 345:5551",
+  "source_log": "AI-20261216T215339Z-3c26d0636db7",
+  "reported_by": "TomasJaures",
+  "reported_at_utc": "2026-12-17T00:11:25+00:00",
+  "reviewed_by": null,
+  "reviewed_at_utc": null,
+  "review_reason": null
+}
